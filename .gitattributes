@@ -1,0 +1,4 @@
+机械原理/** filter=lfs diff=lfs merge=lfs -text
+电工电子学/** filter=lfs diff=lfs merge=lfs -text
+大物/** filter=lfs diff=lfs merge=lfs -text
+复变函数/** filter=lfs diff=lfs merge=lfs -text
