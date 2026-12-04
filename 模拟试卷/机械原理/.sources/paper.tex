@@ -1,0 +1,126 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={机械原理 模拟试卷}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 机械原理}
+\fancyhead[R]{\small 模拟试卷}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 机械原理期末模拟试卷}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+姓名\rule[-.2ex]{23mm}{.35pt}\quad 班级\rule[-.2ex]{23mm}{.35pt}\quad 学号\rule[-.2ex]{23mm}{.35pt}
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|c|c|c|c|c|c|c|}\hline
+题号 & 一 & 二 & 三 & 四 & 五 & 总分 \\ \hline
+满分 & 12 & 15 & 12 & 41 & 20 & 100 \\ \hline
+得分 &  &  &  &  &  &  \\ \hline\end{tabular}\end{center}
+\section*{一、单项选择题（12 分，每题 2 分）}
+\begin{samepage}\noindent 1. 平面转动副提供的独立约束数为（ ）。\par\noindent A. 1\hspace{1.2em}B. 2\hspace{1.2em}C. 3\hspace{1.2em}D. 0\par
+\end{samepage}
+\begin{samepage}\noindent 2. 铰链四杆长度满足严格 Grashof 条件，最短杆为机架时一般为（ ）。\par\noindent A. 双摇杆\hspace{1.2em}B. 曲柄摇杆\hspace{1.2em}C. 双曲柄\hspace{1.2em}D. 曲柄滑块\par
+\end{samepage}
+\begin{samepage}\noindent 3. 标准渐开线齿轮分度圆直径为（ ）。\par\noindent A. $m/z$\hspace{1.2em}B. $z/m$\hspace{1.2em}C. $2mz$\hspace{1.2em}D. $mz$\par
+\end{samepage}
+\begin{samepage}\noindent 4. 标准外直齿轮啮合，节点处的两齿廓速度关系为（ ）。\par\noindent A. 纯滚动\hspace{1.2em}B. 相对滑动最大\hspace{1.2em}C. 两速度相反\hspace{1.2em}D. 取决于齿宽\par
+\end{samepage}
+\begin{samepage}\noindent 5. 凸轮滚子半径过大时，外凸段实际轮廓可能（ ）。\par\noindent A. 自动降低压力角\hspace{1.2em}B. 变得更平缓且始终无问题\hspace{1.2em}C. 失真或出现尖点\hspace{1.2em}D. 改变给定转速\par
+\end{samepage}
+\begin{samepage}\noindent 6. 飞轮主要用于减小（ ）。\par\noindent A. 周期性速度波动\hspace{1.2em}B. 安装误差\hspace{1.2em}C. 平均负载\hspace{1.2em}D. 电机旋向\par
+\end{samepage}
+\section*{二、填空题（15 分，每题 1 分）}
+\begin{samepage}\noindent 1. 三个构件共轴的平面复合铰等效\blank 个转动副。\par
+\end{samepage}
+\begin{samepage}\noindent 2. 平面机构有 $n$ 个活动构件时，无特殊约束情况下 $F=$\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 3. 包含只影响滚子自转的运动称为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 4. 机架相邻最短杆、严格满足 Grashof 条件时通常形成\blank 机构。\par
+\end{samepage}
+\begin{samepage}\noindent 5. 匀速曲柄的对应回转角为 $200^\circ$ 和 $160^\circ$，急回系数为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 6. 以低副取代高副时必须使原瞬时\blank 关系保持一致。\par
+\end{samepage}
+\begin{samepage}\noindent 7. 在箱体内直接安装的两外啮合齿轮转向\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 8. 渐开线齿廓某点的法线与该轮\blank 相切。\par
+\end{samepage}
+\begin{samepage}\noindent 9. 外啮合标准直齿轮的标准中心距为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 10. 齿轮惰轮可改变输出\blank，传动比的绝对值不变。\par
+\end{samepage}
+\begin{samepage}\noindent 11. 在通常以起点位移为零的凸轮推程中，紧邻推程之前的近休止从动件位移为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 12. 凸轮从动件速度突然跳变对应\blank 冲击。\par
+\end{samepage}
+\begin{samepage}\noindent 13. 回转件仅由同一平面上的不平衡质量造成的失衡属于\blank 不平衡。\par
+\end{samepage}
+\begin{samepage}\noindent 14. 角速度上下界给定时，速度波动系数采用\blank 除以平均角速度。\par
+\end{samepage}
+\begin{samepage}\noindent 15. 摩擦角 $\varphi$ 与摩擦因数关系是 $\tan\varphi=$\blank。\par
+\end{samepage}
+\section*{三、简答题（12 分，每题 6 分）}
+\begin{samepage}\noindent 1. 分别说明平面四杆的极位、死点与急回。\par
+\end{samepage}
+\vspace{17mm}
+\begin{samepage}\noindent 2. 为什么高速下凸轮不能采用等速推程直接接休止？简谐推程接休止还有什么缺点？\par
+\end{samepage}
+\vspace{17mm}
+\section*{四、图解与作图分析（41 分）}
+\begin{samepage}\noindent 1. 平面机构有五个活动构件。除机架外的构件计数已经给出；图上有四个普通转动副、一个由三个构件共轴组成的复合铰和两个高副。自由度公式适用，无局部自由度和虚约束。求自由度与独立原动件数，并指出把复合铰误算成一个低副会得到什么数。（9 分）\par
+\end{samepage}
+\vspace{24mm}
+\begin{samepage}\noindent 2. 画中心曲柄滑块简图，若 $OA=30$ mm、连杆 $AB=90$ mm，滑块导路通过 O，且滑块在 O 右侧。分别标出滑块两个极位、行程及两极位的曲柄位置。（12 分）\par
+\begin{center}\includegraphics[width=.42\linewidth]{figures/slider.pdf}\end{center}
+\end{samepage}
+\vspace{34mm}
+\begin{samepage}\noindent 3. 给一平底直动从动件某瞬时沿竖直方向运动。画平底和接触处凸轮切线、公法线及从动件速度方向，指出理想压力角。（10 分）\par
+\end{samepage}
+\vspace{24mm}
+\begin{samepage}\noindent 4. 画 $C$ 为圆心的偏心圆盘和转轴 $O$，设 $OC=10$ mm、盘半径 40 mm；水平导路穿过 $O$，从动件为竖直平底并接右侧轮廓。画最大与最小升程位置，求总升程。（10 分）\par
+\end{samepage}
+\vspace{24mm}
+\section*{五、计算题（20 分，每题 10 分）}
+\begin{samepage}\noindent 1. 一对标准外啮合直齿轮 $z_1=20,z_2=50,m=3$ mm，$\alpha=20^\circ$，齿顶高系数为 1、顶隙系数为 0.25。求中心距、小轮基圆、齿顶圆和齿根圆直径。小轮顺时针 900 r/min 时求大轮转速及方向。\par
+\end{samepage}
+\vspace{24mm}
+\begin{samepage}\noindent 2. 外齿轮 1（18 齿）带动 2（54 齿），2 与 3（24 齿）同轴固联，3 以外啮合带动 4（48 齿）。求 $n_1/n_4$、4 的转向及 $n_1=720$ r/min 时的 $n_4$。若在 3 和 4 之间插入一只外惰轮，结果如何变？\par
+\end{samepage}
+\vspace{24mm}
+\section*{附加训练（不计入 100 分）}
+太阳轮 24 齿、内齿圈 72 齿，齿圈固定，太阳轮输入 600 r/min。求行星架转速。
+\end{document}

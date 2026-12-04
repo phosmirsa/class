@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={工程力学 模拟试卷答案}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 工程力学}
+\fancyhead[R]{\small 模拟试卷答案}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 工程力学期末模拟试卷答案}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+《工程力学 I》样卷，第1–5页。八道单选、七空、五道计算。样卷各部分标分相加为 100。
+\section*{一、单项选择题（16 分，每题 2 分）}
+\noindent 1. A（等大反向共线）\qquad 2. B（保持不变）\qquad 3. C（3）\qquad 4. D（两端挠度均零）\qquad 5. B（断后伸长率）\qquad 6. C（外缘）\qquad 7. A（减半）\qquad 8. D（四分之一）
+\par\src{样卷第1–5页；01 讲义静力、应力、弯曲、扭转与稳定}
+\section*{二、填空题（14 分，每题 2 分）}
+\noindent 1. 2\qquad 2. 5\qquad 3. 200\qquad 4. $2F/(\pi d^2)$\qquad 5. 剪力 $V$\qquad 6. 50\qquad 7. 1
+\par\src{样卷第1–5页；01 讲义静力、应力、弯曲、扭转与稳定}
+\section*{三、支座反力（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. $A_x=0$（2分）。取逆时针为正，$6B_y-36-12=0$ 得 $B_y=8$ kN（6分）；$A_y=10$ kN（3分）。静摩擦上限 2 kN，实际 1.6 kN、反向（4分）。\par
+\end{samepage}
+\src{静力平衡、库仑摩擦｜《工程力学I》样卷 pp.1–2}
+\section*{四、轴向变形及销钉（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. $\sigma=80$ MPa（3分），$\Delta L=PL/(EA)=0.24$ mm（3分）。双剪 $\tau=P/(2\pi d^2/4)\approx106.1$ MPa（5分）。中板 $P/(dt)=250$ MPa，侧板各 $P/(2dt)=166.7$ MPa，最大为 250 MPa（4分）。挤压用投影面积。\par
+\end{samepage}
+\src{轴向变形、双剪、挤压｜样卷 p.2 销钉题；01讲义 L13–L14}
+\section*{五、弯曲内力与挠度（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. 两端反力各 12 kN（4分）。自左 $V=12-6x$ kN（3分），$M=12x-3x^2$ kN m，两端零、跨中最大 12 kN m（4分）。$5qL^4/(384EI)=0.0125$ m，下挠 12.5 mm（4分）。刚度计算统一 SI。\par
+\end{samepage}
+\src{支反力、剪弯图、刚度｜样卷 p.2 单选7；p.3 后计算题}
+\section*{六、压杆稳定（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. 两方向 $L_e=2$ m，弱轴给 $P_{cr}=\pi^2EI_2/L_e^2=49.35$ kN（6分），许可压力 $19.74$ kN（4分）。弱轴新临界 197.39 kN，强轴保持 98.70 kN，改由强轴控制（5分）。先对两平面分别计算。\par
+\end{samepage}
+\src{有效长度、弱轴、许可压力｜样卷末页压杆题；01讲义 L15}
+\section*{七、组合弯扭强度（10 分，每题 10 分）}
+\begin{samepage}\noindent 1. $\sigma=32M/(\pi d^3)\approx48.9$ MPa（4分），$\tau=16T/(\pi d^3)\approx18.3$ MPa（3分）。弯曲边缘 $\sqrt{\sigma^2+3\tau^2}\approx58.3$ MPa（3分）。\par
+\end{samepage}
+\src{圆轴组合强度｜01讲义 L12–L13；样卷扭转与强度题}
+\section*{附加训练（不计入 100 分）}
+$-P/A\pm Pe/W=-20\pm30$ MPa，两边缘分别 $+10,-50$ MPa。有效长度加倍，临界压力变为原四分之一。\par\src{组合轴力、弯曲与稳定｜01讲义 L13、L15}
+\end{document}

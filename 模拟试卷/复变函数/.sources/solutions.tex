@@ -1,0 +1,90 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={复变函数 模拟试卷答案}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 复变函数}
+\fancyhead[R]{\small 模拟试卷答案}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 复变函数期末模拟试卷答案}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+2023 A 和 2024 A 标注卷（E23A、E24A）第1–4页。采用五空、奇点分类、五道积分、Laurent、调和、Fourier 与初值问题。
+\section*{一、填空题（20 分，每题 4 分）}
+\noindent 1. -4\qquad 2. $-i\pi/2$\qquad 3. 非正实轴\qquad 4. 4\qquad 5. $1/2$
+\par\src{E23A 第1–4页；E24A 第1–4页；01 讲义 L2.3、L4.2、L5.2–5.3、L8.2}
+\section*{二、孤立奇点分类（10 分，每题 10 分）}
+\begin{samepage}\noindent 1. $1-\cos z=z^2/2+O(z^4)$，原点可去且补值 $1/2$（4分）。$1-\cos1\ne0$，$z=1$ 为二阶极点（3分）。令 $\zeta=1/z$，$\cos(1/\zeta)$ 的主部含无限项；乘一个非零亚纯因子后仍是本性奇点，故 $\infty$ 是本性奇点（3分）。\par
+\end{samepage}
+\src{C5.1.2、C5.1.3｜E23A p.2 II；E24A p.2 II}
+\section*{三、积分题（30 分，每题 6 分）}
+\begin{samepage}\noindent 1. 柯西导数公式给 $2\pi i e^{1/2}$。\par
+\end{samepage}
+\src{E23A 第1–4页；E24A 第1–4页；01 讲义 L2.3、L4.2、L5.2–5.3、L8.2}
+\begin{samepage}\noindent 2. 两留数为 $-1,2$，积分 $2\pi i$。\par
+\end{samepage}
+\src{E23A 第1–4页；E24A 第1–4页；01 讲义 L2.3、L4.2、L5.2–5.3、L8.2}
+\begin{samepage}\noindent 3. 部分分式为 $[(x^2+1)^{-1}-(x^2+9)^{-1}]/8$，得 $\pi/12$。\par
+\end{samepage}
+\src{E23A 第1–4页；E24A 第1–4页；01 讲义 L2.3、L4.2、L5.2–5.3、L8.2}
+\begin{samepage}\noindent 4. 置 $z=e^{i\theta}$，得 $(2/i)\oint dz/(z^2+6z+1)$，内极点 $-3+\sqrt8$，结果 $2\pi/\sqrt8$。\par
+\end{samepage}
+\src{E23A 第1–4页；E24A 第1–4页；01 讲义 L2.3、L4.2、L5.2–5.3、L8.2}
+\begin{samepage}\noindent 5. $\mathcal L(\sin3t)=3/(s^2+9)$，代 $s=2$ 得 $3/13$。\par
+\end{samepage}
+\src{E23A 第1–4页；E24A 第1–4页；01 讲义 L2.3、L4.2、L5.2–5.3、L8.2}
+\section*{四、Laurent 展开（10 分，每题 10 分）}
+\begin{samepage}\noindent 1. 置 $w=z-i$，分式为 $[1/(w-1)-1/(w+3)]/4$（3分）。第一项用 $|1/w|<1$，第二项用 $|w/3|<1$，得 $\tfrac14\sum_{n\ge0}w^{-n-1}-\tfrac1{12}\sum_{n\ge0}(-w/3)^n$（6分）；负一次项系数 $1/4$（1分）。两项公比方向相反。\par
+\begin{center}\includegraphics[width=.42\linewidth]{figures/annulus.pdf}\end{center}
+\end{samepage}
+\src{C4.4.2、C4.4.3｜E23A p.3 IV；E24A p.3 IV}
+\section*{五、调和函数（10 分，每题 10 分）}
+\begin{samepage}\noindent 1. $\Delta u=(a^2-4)e^{ax}\cos(2y)$，所以 $a=2$（3分）。$v_y=u_x=2e^{2x}\cos(2y)+2x$ 得 $v=e^{2x}\sin(2y)+2xy+C(x)$（3分）；$v_x=-u_y$ 给 $C'=0$，初值给 $C=2$（3分）。$f=e^{2z}+z^2+2i$（1分）。\par
+\end{samepage}
+\src{C3.7.2｜E23A p.3 V；E24A p.3 V}
+\section*{六、Fourier 变换（10 分，每题 10 分）}
+\begin{samepage}\noindent 1. 直接积分为 $1/(3+i\omega)$（4分）。反演取左右均值 $1/2$（2分），把对称截断下相消的奇虚部去掉得 $\tfrac1\pi\int_0^\infty 3/(9+\omega^2)d\omega=1/2$，积分为 $\pi/2$（4分）。\par
+\end{samepage}
+\src{C7.3.1、C7.3.2｜E23A p.4 VI；E24A p.4 VI}
+\section*{七、Laplace 初值问题（10 分，每题 10 分）}
+\begin{samepage}\noindent 1. $[(s+1)(s+2)]Y=1+1/(s+1)$（4分）；右端为 $(s+2)/(s+1)$，所以 $Y=(s+1)^{-2}$（4分）。逆变换 $y=te^{-t}$（1分）；$y'(0)=1$ 且代回左端为 $e^{-t}$（1分）。\par
+\end{samepage}
+\src{C8.2.2、C8.4.1｜E23A p.4 VII；E24A p.4 VII}
+\section*{附加训练（不计入 100 分）}
+外环两个分式的 $w^{-1}$ 项系数分别 $1/4,-1/4$，总和为零。延时性质给 $e^{-2s}/(s+1)^2$，收敛半平面 $\operatorname{Re}s>-1$。\par\src{C4.4.3、C8.2.3｜E24A pp.3–4 IV、VII；L8.2 slides 12–18}
+\end{document}

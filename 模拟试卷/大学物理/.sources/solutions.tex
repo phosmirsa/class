@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={大学物理 模拟试卷答案}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 大学物理}
+\fancyhead[R]{\small 模拟试卷答案}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 大学物理期末模拟试卷答案}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+2023 A（S10）第1–3页。采用 15 道单选、10 道填空、4 道计算；主要计算主题用 S10、S12、S13 交叉核对。
+\section*{一、单项选择题（30 分，每题 2 分）}
+\noindent 1. C（速度大小最大）\qquad 2. A（零）\qquad 3. B（$-x$）\qquad 4. D（$\lambda/2$）\qquad 5. C（加倍）\qquad 6. A（暗）\qquad 7. B（$a\sin\theta=\lambda$）\qquad 8. D（1/2）\qquad 9. C（相同）\qquad 10. A（内能不变）\qquad 11. C（零）\qquad 12. D（单位时间发射的电子数）\qquad 13. C（$180^\circ$）\qquad 14. A（动量大小）\qquad 15. D（大于阱底）
+\par\src{S10 第1–3页；S12 第1–3页；S13 第1–3页；01 讲义 §1–6}
+\section*{二、填空题（30 分，每题 3 分）}
+\noindent 1. 0.75\qquad 2. 8\qquad 3. $f$\qquad 4. 300\qquad 5. 3\qquad 6. $3R/2$\qquad 7. 50\%\qquad 8. 1.2\qquad 9. 13.6\qquad 10. $2/a$
+\par\src{S10 第1–3页；S12 第1–3页；S13 第1–3页；01 讲义 §1–6}
+\section*{三、计算题（40 分，每题 10 分）}
+\begin{samepage}\noindent 1. 固定相位向 $+x$；$\lambda=2\pi/(5\pi)=0.40$ m，$u=20\pi/(5\pi)=4.0$ m/s（4分）。$\partial_ty=-0.4\pi\sin(20\pi t-5\pi x)$ 给 $+0.4\pi$ m/s（3分）。节间距 $\lambda/2=0.20$ m，向右第一腹 $\lambda/4=0.10$ m（3分）。\par
+\end{samepage}
+\src{10-2、10-5｜S10 p.3 波动计算；S13 p.3 Q31}
+\begin{samepage}\noindent 2. $d/\lambda=4.8$，候选 $-4$ 至 $4$（3分）。$d/a=3$，去掉 $\pm3$；保留 $0,\pm1,\pm2,\pm4$（4分）。$\theta_2=\arcsin(1/2.4)\approx24.6^\circ$（3分）。零级不缺。\par
+\end{samepage}
+\src{11-8｜S10 p.3 计算2；S13 p.1 Q7}
+\begin{samepage}\noindent 3. 面积 $W=(2\times10^5)(2\times10^{-3})=400$ J（3分）。等体升压 $Q=\Delta U=\tfrac32 V\Delta p=300$ J（2分）；等压膨胀 $Q=\tfrac52p\Delta V=1500$ J（3分）。后两段放热，故 $\eta=400/1800=22.2\%$（2分）。效率分母只加吸热段。\par
+\end{samepage}
+\src{13-2、13-3、13-5｜S10 p.3 计算3；S12 p.3 Q28；S13 p.2 Q27}
+\begin{samepage}\noindent 4. 波函数为 $\sqrt{2/a}\sin(2\pi x/a)$（3分）。积分 $[x/a-\sin(4\pi x/a)/(4\pi)]_0^{a/8}=1/8-1/(4\pi)\approx0.0454$（4分）。能级比为 4（2分）。中点为该定态波函数节点（1分）。\par
+\end{samepage}
+\src{量子补讲 §6.5｜S10 p.3 计算4；S12 p.3 Q29}
+\section*{附加训练（不计入 100 分）}
+$\eta=1-8^{-2/3}=3/4$。波长增量与 $h/(m_ec)$ 之比 $1-\cos60^\circ=1/2$。角度决定增量，效率采用绝对体积比。\par\src{13-5、量子补讲 §6.2｜S13 p.2 Q20、Q27–28}
+\end{document}

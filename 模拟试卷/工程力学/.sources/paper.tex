@@ -1,0 +1,108 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={工程力学 模拟试卷}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 工程力学}
+\fancyhead[R]{\small 模拟试卷}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 工程力学期末模拟试卷}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+姓名\rule[-.2ex]{23mm}{.35pt}\quad 班级\rule[-.2ex]{23mm}{.35pt}\quad 学号\rule[-.2ex]{23mm}{.35pt}
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|c|c|c|c|c|c|c|c|c|}\hline
+题号 & 一 & 二 & 三 & 四 & 五 & 六 & 七 & 总分 \\ \hline
+满分 & 16 & 14 & 15 & 15 & 15 & 15 & 10 & 100 \\ \hline
+得分 &  &  &  &  &  &  &  &  \\ \hline\end{tabular}\end{center}
+\section*{一、单项选择题（16 分，每题 2 分）}
+\begin{samepage}\noindent 1. 仅受两个力且处于平衡的刚体，两力必须（ ）。\par\noindent A. 等大反向共线\hspace{1.2em}B. 等大同向\hspace{1.2em}C. 相互垂直\hspace{1.2em}D. 作用于同一点\par
+\end{samepage}
+\begin{samepage}\noindent 2. 力偶矩在同一平面由 A 点换到 B 点求矩，其值（ ）。\par\noindent A. 取决于距离\hspace{1.2em}B. 保持不变\hspace{1.2em}C. 变号\hspace{1.2em}D. 变为零\par
+\end{samepage}
+\begin{samepage}\noindent 3. 固定端平面支座独立反力分量含力矩共（ ）。\par\noindent A. 1\hspace{1.2em}B. 2\hspace{1.2em}C. 3\hspace{1.2em}D. 4\par
+\end{samepage}
+\begin{samepage}\noindent 4. 简支梁两端的挠度必满足（ ）。\par\noindent A. 左端为零、右端未知\hspace{1.2em}B. 两端均非零\hspace{1.2em}C. 两端转角均零\hspace{1.2em}D. 两端挠度均零\par
+\end{samepage}
+\begin{samepage}\noindent 5. 延性与脆性通常可借拉伸试样的（ ）区分。\par\noindent A. 密度\hspace{1.2em}B. 断后伸长率\hspace{1.2em}C. 弹性模量\hspace{1.2em}D. 泊松比\par
+\end{samepage}
+\begin{samepage}\noindent 6. 实心圆轴最大扭转剪应力出现在（ ）。\par\noindent A. 轴线\hspace{1.2em}B. 半径中点\hspace{1.2em}C. 外缘\hspace{1.2em}D. 整个截面一样\par
+\end{samepage}
+\begin{samepage}\noindent 7. 一根拉杆均匀伸长，弹性范围内加倍截面后伸长量（ ）。\par\noindent A. 减半\hspace{1.2em}B. 加倍\hspace{1.2em}C. 不变\hspace{1.2em}D. 变为四分之一\par
+\end{samepage}
+\begin{samepage}\noindent 8. 同一材料、同一截面压杆有效长度加倍，欧拉临界载荷变为（ ）。\par\noindent A. 两倍\hspace{1.2em}B. 四倍\hspace{1.2em}C. 一半\hspace{1.2em}D. 四分之一\par
+\end{samepage}
+\section*{二、填空题（14 分，每题 2 分）}
+\begin{samepage}\noindent 1. 一般平面平行力系独立平衡方程有\blank 个。\par
+\end{samepage}
+\begin{samepage}\noindent 2. 平面力 $F_x=3$ N、$F_y=4$ N 的合力大小为\blank N。\par
+\end{samepage}
+\begin{samepage}\noindent 3. $N=800$ N、$\mu_s=0.25$ 时最大静摩擦力为\blank N。\par
+\end{samepage}
+\begin{samepage}\noindent 4. 直径 $d$ 的双剪销钉传递 $F$ 时平均剪应力为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 5. 在正弯矩使下缘受拉的约定下，有分布载荷区段 $dM/dx=$\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 6. 三个主应力为 $60,20,-40$ MPa，绝对最大剪应力为\blank MPa。\par
+\end{samepage}
+\begin{samepage}\noindent 7. 无侧移理想两端铰支压杆的有效长度系数是\blank。\par
+\end{samepage}
+\section*{三、支座反力（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. 跨长 6 m 的水平简支梁，左铰右滚，距左 2 m 处受 18 kN 向下力，另有 12 kN m 顺时针力偶。求支座反力。另一水平面物块重 5 kN，静摩擦因数 0.4，受水平力 1.6 kN，求实际摩擦力。\par
+\begin{center}\includegraphics[width=.42\linewidth]{figures/beam.pdf}\end{center}
+\end{samepage}
+\vspace{34mm}
+\section*{四、轴向变形及销钉（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. 一根直杆 $L=600$ mm、$A=300$ mm$^2$、$E=200$ GPa，受轴拉 24 kN。求应力和伸长。另有同载荷双剪销钉直径 12 mm，中板厚 8 mm、两侧板各厚 6 mm，求平均剪应力及最大平均挤压应力。\par
+\end{samepage}
+\vspace{34mm}
+\section*{五、弯曲内力与挠度（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. 简支梁长 4 m，全跨均布载荷 6 kN/m。取正弯矩为下缘受拉，画或给出剪力、弯矩表达式。若 $E=200$ GPa、$I=8.0\times10^{-6}$ m$^4$，求跨中挠度大小。\par
+\begin{center}\includegraphics[width=.42\linewidth]{figures/udl.pdf}\end{center}
+\end{samepage}
+\vspace{34mm}
+\section*{六、压杆稳定（15 分，每题 15 分）}
+\begin{samepage}\noindent 1. 压杆长 2.0 m，截面 $I_1=2.0\times10^{-7}$、$I_2=1.0\times10^{-7}$ m$^4$，$E=200$ GPa。绕两主轴的端部约束均为两端铰支，给定满足欧拉公式适用范围。求控制临界载荷和按稳定安全系数 2.5 的许可压力；若只在弱轴屈曲方向将有效长减半，重算控制临界载荷。\par
+\end{samepage}
+\vspace{34mm}
+\section*{七、组合弯扭强度（10 分，每题 10 分）}
+\begin{samepage}\noindent 1. 直径 50 mm 的实心圆轴圆周处有最大弯矩 600 N m 和扭矩 450 N m。求最大弯曲正应力、扭转剪应力，并给相应 von Mises 等效应力。\par
+\end{samepage}
+\vspace{24mm}
+\section*{附加训练（不计入 100 分）}
+矩形短柱 $A=1000$ mm$^2$、弯曲截面模量 $W=8000$ mm$^3$，轴压 20 kN、偏心距 12 mm。求两边缘应力（拉为正）。若同一细长杆有效长度从 $L$ 变成 $2L$，欧拉临界力如何变？
+\end{document}

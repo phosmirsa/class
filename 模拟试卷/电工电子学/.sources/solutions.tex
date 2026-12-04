@@ -1,0 +1,82 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={电工电子学 模拟试卷答案}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 电工电子学}
+\fancyhead[R]{\small 模拟试卷答案}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 电工电子学期末模拟试卷答案}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+20电工电子 A（电子工程系）期末卷，第1–2个 PDF 物理页，共四个卷面页。该卷区分分析简答与综合计算。保留 20/10/30/40 的分区，计算题按本卷的三道综合题分配。
+\section*{一、单项选择题（20 分，每题 2 分）}
+\noindent 1. B（短路）\qquad 2. C（电压）\qquad 3. D（滞后端电压）\qquad 4. A（1）\qquad 5. B（2）\qquad 6. C（高于基极）\qquad 7. D（反相）\qquad 8. A（0）\qquad 9. A（沿到来时的 $D$）\qquad 10. A（过载）
+\par\src{E01–E04 选择、填空、分析题；01 讲义 L01–L08、数字逻辑补讲}
+\section*{二、填空题（10 分，每题 1 分）}
+\noindent 1. 2\qquad 2. 0.10\qquad 3. 0.6\qquad 4. $\sqrt3$\qquad 5. 0.7\qquad 6. 20\qquad 7. $-R_f/R_{in}$\qquad 8. $A$\qquad 9. 22\qquad 10. 4
+\par\src{E01–E04 选择、填空、分析题；01 讲义 L01–L08、数字逻辑补讲}
+\section*{三、分析简答题（30 分，每题 6 分）}
+\begin{samepage}\noindent 1. 截止时输出等于输入，验证 $u_i\le2.7$ V（2分）。导通时 $u_o=2.7$ V，对应 $u_i>2.7$ V（2分）。输入 6 V 时 $I_D=(6-2.7)/1000=3.3$ mA（2分）。\par
+\end{samepage}
+\src{L06 二极管导通与限幅｜E01 与 E03 限幅题；L06}
+\begin{samepage}\noindent 2. $u_C(0^+)=8$ V、$u_C(\infty)=2$ V、$\tau=0.20$ s（3分），$u_C=2+6e^{-5t}$ V（1分）。$i_C(0^+)=(2-8)/20000=-0.30$ mA（1分）；$t=(\ln2)/5=0.139$ s（1分）。\par
+\end{samepage}
+\src{L03 一阶电路｜E02 前部；L03 三要素法}
+\begin{samepage}\noindent 3. 在线性负反馈下 $u_o=-4u_1-2u_2=2-4u_1$（2分）。$u_1=2$ 时 $-6$ V，$u_1=4$ 的线性预测 $-14$ V，实际 $-9$ V（2分）。由 $-9<2-4u_1<9$ 得 $-1.75<u_1<2.75$ V（2分）。饱和后不能继续套虚短。\par
+\end{samepage}
+\src{L08 负反馈、反相求和｜E01、E04 运放题；L08 §8.3}
+\begin{samepage}\noindent 4. $F=A(B+\bar BC)=A(B+C)$（2分），代入得 $F=C$（1分）。每个有效沿采样的是翻转前的 $\bar Q$，沿后序列 $1,0,1,0$（2分），频率为时钟的一半（1分）。\par
+\end{samepage}
+\src{数字逻辑补讲 H5、D触发器｜H5 第9–10章；E01–E04 数字题}
+\begin{samepage}\noindent 5. 负载本身有功和支路电流保持，电容抵消感性无功的份额，供电线路合电流减小，补偿至零无功时最小。\par
+\end{samepage}
+\src{E01–E04 选择、填空、分析题；01 讲义 L01–L08、数字逻辑补讲}
+\section*{四、综合计算题（40 分）}
+\begin{samepage}\noindent 1. $V_{th}=18\cdot6/9=12$ V（4分）；电源短路后 $R_{th}=3\parallel6=2\,\mathrm{k}\Omega$（3分）。$V_L=12\cdot4/6=8$ V，$P=8^2/(4000)=16$ mW（5分）。\par
+\end{samepage}
+\src{L01、L02 电路定律与等效｜E01 前部电路题；E02 电路分析；L02}
+\begin{samepage}\noindent 2. $|Z|=50\,\Omega$，$I=2$ A（4分），电流滞后、$\cos\phi=0.6$，$P=120$ W（5分）。星接相电压 100 V、线电流 2 A，总有功功率 $3\times120=360$ W（5分）。\par
+\end{samepage}
+\src{L04、L05 相量及功率｜E01、E02 交流题；L04–L05}
+\begin{samepage}\noindent 3. $I_B=11.3/470\,\mathrm{mA}=24.0\,\mu$A，按放大区 $I_C\approx2.40$ mA（5分）。$V_{CE}=12-I_CR_C=6.71$ V，集基反偏，放大区假设成立（4分）。$g_m=I_C/V_T\approx0.0925$ S，$A_v=-g_m(R_C\parallel R_L)\approx-102$（5分）。\par
+\end{samepage}
+\src{L07 Q点、共射增益｜E01 p.4；E02 pp.2–3；E03 p.7}
+\section*{附加训练（不计入 100 分）}
+当输入试图低于 $2-0.7=1.3$ V 时二极管导通，输出钳在 1.3 V。感性支路 $Q=I^2X_L=160$ var，电容应提供 $-160$ var；原支路电流仍为 2 A。\par\src{L04、L06｜E01、E03 限幅；L04 无功功率}
+\end{document}

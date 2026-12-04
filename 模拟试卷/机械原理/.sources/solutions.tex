@@ -1,0 +1,83 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={机械原理 模拟试卷答案}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 机械原理}
+\fancyhead[R]{\small 模拟试卷答案}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 机械原理期末模拟试卷答案}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+2015 D1A（A15）卷面，第1–3页。六道单选、15 空、两道简答、四道图解或作图分析、两道计算。
+\section*{一、单项选择题（12 分，每题 2 分）}
+\noindent 1. B（2）\qquad 2. C（双曲柄）\qquad 3. D（$mz$）\qquad 4. A（纯滚动）\qquad 5. C（失真或出现尖点）\qquad 6. A（周期性速度波动）
+\par\src{A15 第1–3页；E1 第1–5页；01 讲义 L02、L04、L06、L08–L11}
+\section*{二、填空题（15 分，每题 1 分）}
+\noindent 1. 2\qquad 2. $3n-2P_L-P_H$\qquad 3. 局部自由度\qquad 4. 曲柄摇杆\qquad 5. 1.25\qquad 6. 运动（速度）\qquad 7. 相反\qquad 8. 基圆\qquad 9. $m(z_1+z_2)/2$\qquad 10. 转向\qquad 11. 0\qquad 12. 刚性\qquad 13. 静\qquad 14. 最大和最小角速度之差\qquad 15. $\mu$
+\par\src{A15 第1–3页；E1 第1–5页；01 讲义 L02、L04、L06、L08–L11}
+\section*{三、简答题（12 分，每题 6 分）}
+\begin{samepage}\noindent 1. 极位是从动摇杆角位移端点；从摇杆作为主动件分析时，连杆与从动曲柄共线会使传力不能产生所需曲柄转矩；主动曲柄等速且两行程对应的转角不等时，两行程时长不等，形成急回。\par
+\end{samepage}
+\src{A15 第1–3页；E1 第1–5页；01 讲义 L02、L04、L06、L08–L11}
+\begin{samepage}\noindent 2. 等速推程端点速度与休止段不同，速度跳变，引起刚性冲击；简谐端点速度零、加速度非零，接休止有加速度跃变，属于柔性冲击。\par
+\end{samepage}
+\src{A15 第1–3页；E1 第1–5页；01 讲义 L02、L04、L06、L08–L11}
+\section*{四、图解与作图分析（41 分）}
+\begin{samepage}\noindent 1. 复合铰给 $3-1=2$ 个低副，所以 $P_L=6,P_H=2$（3分）。$F=3n-2P_L-P_H=15-12-2=1$（3分）；需要一个独立原动件，误用 $P_L=5$ 会多算两个自由度，得到 3（3分）。\par
+\end{samepage}
+\src{L02 机构结构｜A15 p.2；E1 pp.1、4}
+\begin{samepage}\noindent 2. 导轨穿过 O，曲柄和连杆共线时达到极位。滑块取在 O 右侧的装配支路，距 O 为 $90+30=120$ mm 或 $90-30=60$ mm，行程 60 mm；两曲柄位置方向相对（画导轨和两位置 6 分，两极位与行程 6 分）。\par
+\end{samepage}
+\src{A15 第1–3页；E1 第1–5页；01 讲义 L02、L04、L06、L08–L11}
+\begin{samepage}\noindent 3. 平底水平、接触处轮廓切线水平；共法线和速度线均竖直，理想压力角为 0。平底及切线 4 分，法线和速度 4 分，压力角 2 分。\par
+\end{samepage}
+\src{A15 第1–3页；E1 第1–5页；01 讲义 L02、L04、L06、L08–L11}
+\begin{samepage}\noindent 4. 圆盘最右切点的横坐标是 $x_C+40$，极端取 $x_C=\pm10$，故两位置为 50 与 30 mm，行程 20 mm。两图 6 分，极位计算 4 分。\par
+\end{samepage}
+\src{A15 第1–3页；E1 第1–5页；01 讲义 L02、L04、L06、L08–L11}
+\section*{五、计算题（20 分，每题 10 分）}
+\begin{samepage}\noindent 1. $d_1=60,d_2=150,a=105$ mm（3分）；$d_{b1}=60\cos20^\circ=56.38$ mm（2分）。$d_{a1}=66$ mm、$d_{f1}=52.5$ mm（3分）。$n_2=(20/50)900=360$ r/min，逆时针（2分）。\par
+\end{samepage}
+\src{L08、L09 齿轮几何啮合｜A15 pp.1–2；E1 pp.2、5}
+\begin{samepage}\noindent 2. 同轴 $n_2=n_3$，两对外啮合各变号（3分）。$i=(54/18)(48/24)=6$，4 同向且 120 r/min（4分）。惰轮齿数约掉，大小不变，多一次外啮合则改为反向（3分）。\par
+\end{samepage}
+\src{L10 定轴轮系｜A15 p.2；E1 p.2}
+\section*{附加训练（不计入 100 分）}
+Willis 关系 $(n_s-n_H)/(n_r-n_H)=-72/24=-3$。代入 $n_r=0$ 得 $n_H=150$ r/min，和太阳轮同向。\par\src{L10 太阳轮、行星架｜01讲义 L10}
+\end{document}

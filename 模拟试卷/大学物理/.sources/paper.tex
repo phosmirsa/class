@@ -1,0 +1,120 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={大学物理 模拟试卷}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 大学物理}
+\fancyhead[R]{\small 模拟试卷}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 大学物理期末模拟试卷}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+姓名\rule[-.2ex]{23mm}{.35pt}\quad 班级\rule[-.2ex]{23mm}{.35pt}\quad 学号\rule[-.2ex]{23mm}{.35pt}
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|c|c|c|c|c|}\hline
+题号 & 一 & 二 & 三 & 总分 \\ \hline
+满分 & 30 & 30 & 40 & 100 \\ \hline
+得分 &  &  &  &  \\ \hline\end{tabular}\end{center}
+\section*{一、单项选择题（30 分，每题 2 分）}
+\begin{samepage}\noindent 1. 弹簧振子通过平衡位置时（ ）。\par\noindent A. 加速度、速度均最大\hspace{1.2em}B. 加速度最大\hspace{1.2em}C. 速度大小最大\hspace{1.2em}D. 速度为零\par
+\end{samepage}
+\begin{samepage}\noindent 2. 两同向同频振动等振幅、相差 $\pi$，合振幅为（ ）。\par\noindent A. 零\hspace{1.2em}B. 原值\hspace{1.2em}C. 两倍\hspace{1.2em}D. 随时间变化\par
+\end{samepage}
+\begin{samepage}\noindent 3. 波 $A\cos(\omega t+kx)$ 传播方向为（ ）。\par\noindent A. $+x$\hspace{1.2em}B. $-x$\hspace{1.2em}C. 与 $x$ 无关\hspace{1.2em}D. 无法确定\par
+\end{samepage}
+\begin{samepage}\noindent 4. 机械驻波相邻两个波节相距（ ）。\par\noindent A. $\lambda$\hspace{1.2em}B. $2\lambda$\hspace{1.2em}C. $\lambda/4$\hspace{1.2em}D. $\lambda/2$\par
+\end{samepage}
+\begin{samepage}\noindent 5. 双缝屏距加倍，其他不变，条纹间距（ ）。\par\noindent A. 不变\hspace{1.2em}B. 减半\hspace{1.2em}C. 加倍\hspace{1.2em}D. 变四倍\par
+\end{samepage}
+\begin{samepage}\noindent 6. 在空气中玻璃劈尖反射条纹的接触处通常呈（ ）。\par\noindent A. 暗\hspace{1.2em}B. 亮\hspace{1.2em}C. 彩色必为红\hspace{1.2em}D. 随机\par
+\end{samepage}
+\begin{samepage}\noindent 7. 单缝夫琅禾费衍射的首暗纹满足（ ）。\par\noindent A. $a\sin\theta=0$\hspace{1.2em}B. $a\sin\theta=\lambda$\hspace{1.2em}C. $a\sin\theta=\lambda/2$\hspace{1.2em}D. $a\sin\theta=3\lambda/2$\par
+\end{samepage}
+\begin{samepage}\noindent 8. 理想偏振片透过自然光的强度为原来的（ ）。\par\noindent A. 1\hspace{1.2em}B. 1/4\hspace{1.2em}C. 0\hspace{1.2em}D. 1/2\par
+\end{samepage}
+\begin{samepage}\noindent 9. 同温下所有理想气体分子的平均平动动能（ ）。\par\noindent A. 与质量成正比\hspace{1.2em}B. 与质量成反比\hspace{1.2em}C. 相同\hspace{1.2em}D. 取决于压强\par
+\end{samepage}
+\begin{samepage}\noindent 10. 理想气体等温膨胀时（ ）。\par\noindent A. 内能不变\hspace{1.2em}B. 内能增加\hspace{1.2em}C. 不吸热\hspace{1.2em}D. 气体对外做负功\par
+\end{samepage}
+\begin{samepage}\noindent 11. 正向热机完成整循环，系统内能变化为（ ）。\par\noindent A. 净功\hspace{1.2em}B. 净吸热的两倍\hspace{1.2em}C. 零\hspace{1.2em}D. 恒为负\par
+\end{samepage}
+\begin{samepage}\noindent 12. 光电效应中，同一金属且入射频率已经高于阈值，提高光强首先增大（ ）。\par\noindent A. 逸出功\hspace{1.2em}B. 遏止电压\hspace{1.2em}C. 红限波长\hspace{1.2em}D. 单位时间发射的电子数\par
+\end{samepage}
+\begin{samepage}\noindent 13. 自由电子的康普顿散射波长增量在（ ）最大。\par\noindent A. $0^\circ$\hspace{1.2em}B. $90^\circ$\hspace{1.2em}C. $180^\circ$\hspace{1.2em}D. $60^\circ$\par
+\end{samepage}
+\begin{samepage}\noindent 14. 同德布罗意波长的两粒子必有相同的（ ）。\par\noindent A. 动量大小\hspace{1.2em}B. 动能\hspace{1.2em}C. 速度\hspace{1.2em}D. 质量\par
+\end{samepage}
+\begin{samepage}\noindent 15. 一维无限深势阱的基态能量（ ）。\par\noindent A. 零\hspace{1.2em}B. 随意取值\hspace{1.2em}C. 小于阱底\hspace{1.2em}D. 大于阱底\par
+\end{samepage}
+\section*{二、填空题（30 分，每题 3 分）}
+\begin{samepage}\noindent 1. 简谐振动 $x=0.03\cos(5t)$ 的最大加速度大小为\blank m/s$^2$。\par
+\end{samepage}
+\begin{samepage}\noindent 2. 周期 0.25 s、波长 2 m 的行波波速为\blank m/s。\par
+\end{samepage}
+\begin{samepage}\noindent 3. 频率 $f$ 的单色光进入玻璃，频率为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 4. 空气中波长 $600$ nm 的反射劈尖，相邻暗纹对应厚度差\blank nm。\par
+\end{samepage}
+\begin{samepage}\noindent 5. 光栅周期 $d$、缝宽 $d/3$，正入射最低正缺级是第\blank 级。\par
+\end{samepage}
+\begin{samepage}\noindent 6. 单原子理想气体的摩尔定容热容为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 7. 卡诺热机在 600 K 与 300 K 间工作的效率为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 8. 最大光电子动能为 $1.2$ eV，遏止电压大小是\blank V。\par
+\end{samepage}
+\begin{samepage}\noindent 9. 氢原子从基态电离所需最小能量约为\blank eV。\par
+\end{samepage}
+\begin{samepage}\noindent 10. 宽为 $a$ 的一维无限深势阱，基态阱中心 $x=a/2$ 的概率密度为\blank。\par
+\end{samepage}
+\section*{三、计算题（40 分，每题 10 分）}
+\begin{samepage}\noindent 1. $y(x,t)=0.02\cos(20\pi t-5\pi x)$，单位用 SI。求传播方向、波长、波速和 $x=0.10$ m、$t=0$ 处的质元速度。若同频反向波相位使 $x=0$ 为波节，求相邻节间距和第一腹位置。\par
+\end{samepage}
+\vspace{24mm}
+\begin{samepage}\noindent 2. 光栅周期 $2.4\,\mu$m，缝宽 $0.80\,\mu$m，单色光波长 $0.50\,\mu$m 正入射。列出 $|\theta|<90^\circ$ 的全部可见主极大级次，并算第2级角。\par
+\end{samepage}
+\vspace{24mm}
+\begin{samepage}\noindent 3. 单原子理想气体顺时针作矩形循环，从 $(1.0\,\mathrm L,1.0\times10^5\,\mathrm{Pa})$ 等体升压至 $3.0\times10^5$ Pa，再等压膨胀到 $3.0$ L，最后经等体降压、等压压缩回初态。求净功、各吸热段热量及效率。\par
+\begin{center}\includegraphics[width=.42\linewidth]{figures/pv.pdf}\end{center}
+\end{samepage}
+\vspace{24mm}
+\begin{samepage}\noindent 4. 阱宽 $a$ 的一维无限深势阱处于 $n=2$ 定态。写归一化波函数，求 $[0,a/8]$ 内概率和 $E_2/E_1$，解释为何 $x=a/2$ 概率密度为零。\par
+\end{samepage}
+\vspace{24mm}
+\section*{附加训练（不计入 100 分）}
+理想奥托循环压缩比 8、$\gamma=5/3$，效率多少？另有光子对自由静止电子散射 $60^\circ$，求波长增量与电子康普顿波长之比。
+\end{document}

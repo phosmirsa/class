@@ -1,0 +1,123 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={电工电子学 模拟试卷}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 电工电子学}
+\fancyhead[R]{\small 模拟试卷}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\usepackage{graphicx}
+\newcommand{\blank}{\leavevmode\rule[-.2ex]{18mm}{.35pt}}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 电工电子学期末模拟试卷}\par\medskip 真题结构训练 · 满分 100 分\end{center}
+姓名\rule[-.2ex]{23mm}{.35pt}\quad 班级\rule[-.2ex]{23mm}{.35pt}\quad 学号\rule[-.2ex]{23mm}{.35pt}
+\begin{center}\renewcommand{\arraystretch}{1.3}\begin{tabular}{|c|c|c|c|c|c|}\hline
+题号 & 一 & 二 & 三 & 四 & 总分 \\ \hline
+满分 & 20 & 10 & 30 & 40 & 100 \\ \hline
+得分 &  &  &  &  &  \\ \hline\end{tabular}\end{center}
+\section*{一、单项选择题（20 分，每题 2 分）}
+\begin{samepage}\noindent 1. 理想独立电压源置零时应用（ ）。\par\noindent A. 开路\hspace{1.2em}B. 短路\hspace{1.2em}C. 电阻替代\hspace{1.2em}D. 电流源替代\par
+\end{samepage}
+\begin{samepage}\noindent 2. 理想电容换路瞬间必连续的是（ ）。\par\noindent A. 电流\hspace{1.2em}B. 电阻\hspace{1.2em}C. 电压\hspace{1.2em}D. 电源电压\par
+\end{samepage}
+\begin{samepage}\noindent 3. 串联感性负载的电流（ ）。\par\noindent A. 超前端电压\hspace{1.2em}B. 总与端电压同相\hspace{1.2em}C. 与端电压反相\hspace{1.2em}D. 滞后端电压\par
+\end{samepage}
+\begin{samepage}\noindent 4. 对称星接负载的线电流为相电流的（ ）倍。\par\noindent A. 1\hspace{1.2em}B. $\sqrt3$\hspace{1.2em}C. 3\hspace{1.2em}D. $1/\sqrt3$\par
+\end{samepage}
+\begin{samepage}\noindent 5. 桥式全波整流输出脉动基频为交流电源频率的（ ）倍。\par\noindent A. 1\hspace{1.2em}B. 2\hspace{1.2em}C. 3\hspace{1.2em}D. 4\par
+\end{samepage}
+\begin{samepage}\noindent 6. 固定偏置 NPN 共射放大区内，集电极电位通常（ ）。\par\noindent A. 低于发射极\hspace{1.2em}B. 低于基极\hspace{1.2em}C. 高于基极\hspace{1.2em}D. 等于基极\par
+\end{samepage}
+\begin{samepage}\noindent 7. 共射放大器输出电压相对基极小信号一般（ ）。\par\noindent A. 同相\hspace{1.2em}B. 滞后 90 度\hspace{1.2em}C. 超前 90 度\hspace{1.2em}D. 反相\par
+\end{samepage}
+\begin{samepage}\noindent 8. 理想运放在线性区的输入电流为（ ）。\par\noindent A. 0\hspace{1.2em}B. 1 mA\hspace{1.2em}C. 由反馈电阻唯一决定\hspace{1.2em}D. 无穷大\par
+\end{samepage}
+\begin{samepage}\noindent 9. 上升沿 D 触发器在有效沿后输出为（ ）。\par\noindent A. 沿到来时的 $D$\hspace{1.2em}B. $\bar D$\hspace{1.2em}C. 恒为 0\hspace{1.2em}D. 时钟频率\par
+\end{samepage}
+\begin{samepage}\noindent 10. 热继电器用于电动机的（ ）保护。\par\noindent A. 过载\hspace{1.2em}B. 短路开断\hspace{1.2em}C. 欠压释放\hspace{1.2em}D. 超速\par
+\end{samepage}
+\section*{二、填空题（10 分，每题 1 分）}
+\begin{samepage}\noindent 1. $3\,\mathrm{k}\Omega$ 与 $6\,\mathrm{k}\Omega$ 并联为\blank $\mathrm{k}\Omega$。\par
+\end{samepage}
+\begin{samepage}\noindent 2. $R=10\,\mathrm{k}\Omega$、$C=10\,\mu\mathrm F$ 时串联 RC 的 $\tau=$\blank s。\par
+\end{samepage}
+\begin{samepage}\noindent 3. $R=3\Omega,X_L=4\Omega$ 串联，功率因数为\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 4. 星接对称三相线电压大小为相电压的\blank 倍。\par
+\end{samepage}
+\begin{samepage}\noindent 5. 硅二极管恒压降近似通常取\blank V。\par
+\end{samepage}
+\begin{samepage}\noindent 6. 集电极电流 $2$ mA、$\beta=100$ 时基极电流约为\blank $\mu$A。\par
+\end{samepage}
+\begin{samepage}\noindent 7. 理想反相比例放大器的增益为\blank（用 $R_f,R_{in}$ 表示）。\par
+\end{samepage}
+\begin{samepage}\noindent 8. $A(A+B)=$\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 9. 二进制 $(10110)_2$ 对应十进制\blank。\par
+\end{samepage}
+\begin{samepage}\noindent 10. 若 D 触发器接 $D=\bar Q$，时钟 8 kHz，输出频率为\blank kHz。\par
+\end{samepage}
+\section*{三、分析简答题（30 分，每题 6 分）}
+\begin{samepage}\noindent 1. 输入经 $1\,\mathrm{k}\Omega$ 接输出结点，输出无负载；一只二极管阳极接输出、阴极接理想 $+2$ V 参考，导通压降 0.7 V。写输入输出分段关系，并求输入 6 V 时二极管电流。\par
+\begin{center}\includegraphics[width=.42\linewidth]{figures/limiter.pdf}\end{center}
+\end{samepage}
+\vspace{17mm}
+\begin{samepage}\noindent 2. 电容 $10\,\mu$F 已经充到 8 V，$t=0$ 后改接由理想 2 V 源及串联电阻 $20\,\mathrm{k}\Omega$ 组成的新支路，电容端与电源正端同极性。求 $u_C(t)$、初始流入电容正端的电流及 $u_C=5$ V 的时刻。\par
+\end{samepage}
+\vspace{17mm}
+\begin{samepage}\noindent 3. 理想反相求和器，同相端接地，反馈电阻 $40\,\mathrm{k}\Omega$，两输入分别经 $10$、$20\,\mathrm{k}\Omega$ 接反相端，输出饱和电平为 $\pm 9$ V。给 $u_2=-1$ V，分别求 $u_1=2$ V 与 $u_1=4$ V 的输出。给出线性工作时 $u_1$ 的范围。\par
+\end{samepage}
+\vspace{17mm}
+\begin{samepage}\noindent 4. 三输入函数 $F=AB+A\bar B C$，化简并给 $A=1,B=0$ 时输出。另有上升沿触发 D 触发器，$D=\bar Q$、初始 $Q=0$、无异步信号。写连续 4 个有效沿后的 $Q$ 及输出频率与时钟频率关系。\par
+\end{samepage}
+\vspace{17mm}
+\begin{samepage}\noindent 5. 并联电容提高感性负载端口功率因数时，说明负载本身有功和供电线路的电流如何变化，设端电压固定。\par
+\end{samepage}
+\vspace{17mm}
+\section*{四、综合计算题（40 分）}
+\begin{samepage}\noindent 1. 理想 18 V 源供电，上臂 $3\,\mathrm{k}\Omega$、下臂 $6\,\mathrm{k}\Omega$ 对地，取分压点对地为输出端。求戴维南电压和电阻；接入 $4\,\mathrm{k}\Omega$ 对地负载后求端电压和负载功率。（12 分）\par
+\end{samepage}
+\vspace{34mm}
+\begin{samepage}\noindent 2. 串联 $R=30\,\Omega$、$X_L=40\,\Omega$，加 100 V 有效值电压。求电流、功率因数和有功功率。同样的三支路组成对称星形负载，若线电压 $100\sqrt3$ V，求线电流和总有功功率。（14 分）\par
+\end{samepage}
+\vspace{34mm}
+\begin{samepage}\noindent 3. NPN 共射级，$V_{CC}=12$ V，$R_B=470\,\mathrm{k}\Omega$ 从电源接基极，$R_C=2.2\,\mathrm{k}\Omega$，发射极接地，$\beta=100$、$V_{BE}=0.70$ V。求 Q 点并判断区间。忽略 $r_o$，交流输出并接 $R_L=2.2\,\mathrm{k}\Omega$，输入电压定义在基极对地；取 $V_T=26$ mV，求小信号电压增益。（14 分）\par
+\end{samepage}
+\vspace{34mm}
+\section*{附加训练（不计入 100 分）}
+第三部分第1题把二极管反向，其阳极接 $+2$ V，求新的输出钳位点。第四部分第2题单相支路无功多少？若端口并联一个电容来完全补偿，电容需提供多少无功？
+\end{document}
