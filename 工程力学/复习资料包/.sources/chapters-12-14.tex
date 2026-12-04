@@ -1,0 +1,90 @@
+\section{L13｜第十二章：组合变形}\label{lec:L13}
+\subsection{把外载分到轴向、弯曲与扭转}\label{combined-model}
+厂房立柱的轴向力可能偏离形心，传动轴同时承担弯矩与转矩。在线弹性、小变形且边界条件和载荷路径不变时，按基本受载分别求应力、位移，再在\textbf{同一截面、同一点}按分量叠加，最后选强度准则。分别达到的峰值若不在同一点，不能拼成一个应力单元。\src{L13}{2--3}
+
+\subsection{斜弯曲：两个主惯性平面分别计算}\label{oblique-bending}
+设 $x$ 沿杆轴，$y,z$ 为截面形心主轴，$I_z=\int y^2\,dA$、$I_y=\int z^2\,dA$。通过剪心的端横力沿主轴分为 $F_y=F\cos\alpha$、$F_z=F\sin\alpha$。长度 $l$ 的等截面悬臂在两个方向的自由端挠度绝对值为
+\[
+ |v_y|=\frac{|F_y|l^3}{3EI_z},\qquad
+ |v_z|=\frac{|F_z|l^3}{3EI_y},\qquad
+ \tan\beta=\frac{v_z}{v_y}=\frac{I_z}{I_y}\tan\alpha .
+\]
+角度计算须用分量的符号确定象限。若刚度在两方向不同且两力分量非零，挠度和载荷方向一般不重合。若 $I_y=I_z$，或力恰好仅沿一个主轴，则方向重合。\src{L13}{4--6}
+\begin{center}
+\includegraphics[width=.48\linewidth]{build/figure-oblique.pdf}\par
+{图中取 $F_y,F_z>0$、$I_z>I_y$，故挠度 $\vec v$ 比横力 $\vec F$ 更偏向较柔的 $z$ 方向。\src{L13}{4--6}}
+\end{center}
+
+对截面上的点 $(y,z)$，采用课件将拉应力取正的弯矩符号，可写 $\sigma=M_yz/I_y+M_zy/I_z$。使用其他弯矩正号时须相应改变符号。中性轴由 $\sigma=0$ 求得；纯斜弯曲时通过形心。先找各截面两弯矩的组合，再在该截面的边界点检查；矩形一般查角点，异形截面沿应力梯度找最远边界。\src{L13}{7--10}
+
+\textbf{工字梁算例。}课件给 $W_z=309\,\mathrm{cm^3}$、$W_y=40.9\,\mathrm{cm^3}$、$l=1\,\mathrm m$、许用应力 $140\,\mathrm{MPa}$。C 截面两弯矩绝对值为 $Pl$ 与 $Pl/3$，D 截面为 $Pl/2$ 与 $2Pl/3$。两处均在同侧角点同号叠加。C 限制 $P\le 12.3\,\mathrm{kN}$，D 限制 $P\le 7.81\,\mathrm{kN}$。课件用 $0.33,0.67$ 近似得到 $12.4,7.78\,\mathrm{kN}$；两种计算均由 D 控制。仅看 $M_z$ 的峰值会误选 C。\src{L13}{11--12}
+
+\subsection{偏心拉压：移到形心后补上两个力矩}\label{eccentric-load}
+轴向力 $F$ 的作用线偏离形心 $(y_F,z_F)$ 时，等效为形心处轴力 $N=F$ 加上弯矩，其大小为 $|Fz_F|,|Fy_F|$，符号按取矩方向确定。应力
+\[
+ \sigma(y,z)=\frac{N}{A}+\frac{M_yz}{I_y}+\frac{M_zy}{I_z}.
+\]
+此时零应力线可能移出截面；一向偏压且要求全截面无拉应力时，$|N|/A\ge|M|/W$，即偏距 $e\le W/A$。矩形在该方向的截面高度为 $h$ 时 $e\le h/6$。这是按线弹性截面应力推出的压应力条件，受压细长构件还需单独验稳定。课件开槽方柱例中，剩余截面 $a\times2a$，偏距 $a/2$，最大压应力幅为 $2F/a^2$，原截面为 $F/(4a^2)$，相差 8 倍。\src{L13}{13--15}
+
+\subsection{弯扭：危险截面和危险点分两步找}\label{bend-twist}
+先分别画 $M_y,M_z,T$ 图。圆截面在该位置的合弯矩为 $M=\sqrt{M_y^2+M_z^2}$；危险点处弯曲正应力为 $\pm M/W$，圆周扭转切应力大小为 $|T|/W_t$，其中圆截面 $W_t=2W$。若另有轴力先把 $N/A$ 并入该点正应力，再算 $\sigma_{1,3}=\sigma/2\pm\sqrt{(\sigma/2)^2+\tau^2}$（另一主应力为零）。两轴弯矩合成只对截面主轴上的正交分量成立；对非圆截面，不能把圆轴等效应力简式直接套用。\src{L13}{16--19}
+\[
+ \sigma_{r3}=\sqrt{\sigma^2+4\tau^2},\qquad
+ \sigma_{r4}=\sqrt{\sigma^2+3\tau^2}.
+\]
+只有弯扭且为圆截面时，分别变为 $\sqrt{M^2+T^2}/W$ 和 $\sqrt{M^2+3T^2/4}/W$。
+
+\textbf{读图两例。}反向平行力 $90,100\,\mathrm{kN}$ 产生 $10\,\mathrm{kN}$ 横向合力，以及由偏心作用线产生的 $5\,\mathrm{kN\,m}$ 扭矩。固定端 $W=\pi D^3/32$、$D=100\,\mathrm{mm}$，得 $\sigma=101.9$、$\tau=25.5\,\mathrm{MPa}$，拉侧最大主应力约 $107.9\,\mathrm{MPa}$。另一例两轮加载，B 处 $M=2.1\,\mathrm{kN\,m}$，C 处约 $2.04\,\mathrm{kN\,m}$，两处比较并取有扭矩的一侧，B 处 $|T|=1.5\,\mathrm{kN\,m}$ 控制。直径70 mm 时第三、第四理论分别约 $76.7,73.5\,\mathrm{MPa}$，均低于80 MPa。\src{L13}{20--24}
+
+\recap{按课件小结，用载荷方向与挠度方向的区别检查斜弯曲，用 $N/A$ 与弯曲项同点叠加检查偏压，用 $M$ 与 $T$ 同截面对比检查弯扭。作业1中，上段剩余 $20\times20\,\mathrm{cm^2}$，载荷在形心，压应力75 MPa；下段 $30\times20\,\mathrm{cm^2}$，$e=5$ cm，平均压应力50 MPa，最大压应力再加弯曲项50 MPa，达100 MPa，超过80 MPa。作业2在固定端取 $M=Fl,\ |T|=|m|$ 并分用第三、第四理论。\src{L13}{25--29}}
+
+\section{L14｜第十三章：剪切的实用计算}\label{lec:L14}
+\subsection{连接件、受剪面及名义剪应力}\label{joint-shear}
+铆钉、平键和榫用于把力传过接头。粗短连接件靠近载荷交换处的应力分布复杂，课件采用名义平均应力。剪切使相邻部分沿受剪面相对错动：从受力图沿接合界面切开，取截面平衡确定每一剪切面的 $Q$。单剪承全力，\textbf{对称双剪}每面承 $F/2$。名义剪应力 $\tau=|Q|/A_s\le[\tau]$，$A_s$ 是剪断面面积，许用值可由试验的剪切极限 $\tau_b$ 除安全系数得到。圆销 $A_s=\pi d^2/4$；非对称或多销连接应先确定分载。\src{L14}{2--7}
+\begin{center}
+\includegraphics[width=.70\linewidth]{build/figure-double-shear.pdf}\par
+{\small 中板受 $F$、对称外板各受 $F/2$。两条虚线 S1、S2 穿过销钉的截面为两个剪切面。\src{L14}{5--7}}
+\end{center}
+
+\subsection{挤压应力及三个典型算例}\label{bearing}
+挤压是孔壁与销钉接触面的局部受压。以总接触力 $F_{bs}$ 除接触面在垂直于力方向上的投影面积 $A_{bs}$：$\sigma_{bs}=|F_{bs}|/A_{bs}\le[\sigma_{bs}]$。圆销与厚 $t$ 的板对应投影 $dt$，逐块以其分力、厚度及材料许用值校核。上图若中板厚 $2t$，中板为 $F/(2td)$，两外板各为 $(F/2)/(td)$；若中板厚 $t$，中板变为 $F/(td)$。样卷文字和图示厚度不一致，分别给出两种条件的结果。\src{L14}{8--9}\examref{p.2, 填空4}
+
+\textbf{销钉。} $F=20\,\mathrm{kN}$、$t=10\,\mathrm{mm}$、$[\tau]=60\,\mathrm{MPa}$、$[\sigma_{bs}]=160\,\mathrm{MPa}$，中板按图厚 $2t$。双剪需要 $d\ge\sqrt{2F/(\pi[\tau])}=14.57\,\mathrm{mm}$，挤压需要 $d\ge F/(2t[\sigma_{bs}])=6.25\,\mathrm{mm}$，由剪切控制，取 $d=15\,\mathrm{mm}$。\src{L14}{9}
+
+\textbf{平键。} $m=200\,\mathrm{N\,m}$、轴径 $d=32\,\mathrm{mm}$，由 $Qd/2=m$ 得切向力12.5 kN。键的 $b\times h\times l=10\times8\times50\,\mathrm{mm}$，剪切面积 $bl$ 得25 MPa，有效接触高度取 $h/2$，挤压面积 $hl/2$ 得62.5 MPa，均低于各自的87、100 MPa许用值。\src{L14}{10--11}
+
+\textbf{冲裁及铆钉组。}冲圆孔的剪断面是圆柱侧面 $\pi dt$。孔径25 mm、板厚10 mm、剪切极限300 MPa 所需冲裁力约236 kN。两钢板多铆钉搭接时，除了销钉剪切和孔壁挤压，还要按孔洞削弱后的板净截面验拉断；边距不足时另查边缘撕裂。对称同刚度且无偏心的四销模型才直接按 $F/4$ 分载。\src{L14}{12--14}
+
+\section{L15｜第十四章：压杆稳定}\label{lec:L15}
+\subsection{从直线平衡到屈曲}\label{buckling-concept}
+压杆的稳定性指撤掉小扰动后能否恢复原直线平衡形态。强度看应力承载能力，稳定看形态是否失去。课件薄木杆说明同一截面按 $[\sigma]A$ 可得2000 N，而细长杆很早侧弯；均匀、直轴、轴心受压是理想模型，实际初弯曲与偏心使稳定验算需要安全储备。\src{L15}{2--4}
+
+\subsection{欧拉临界力、长度系数与弱方向}\label{euler-load}
+两端铰支理想杆取小挠度 $v$，截面有 $M=-Nv$，故 $v''+N v/(EI)=0$。置 $k^2=N/(EI)$，解为 $v=A_1\sin kx+A_2\cos kx$。从 $v(0)=v(l)=0$ 得非零挠曲需 $kl=n\pi$，最低非零模态 $n=1$，挠曲线为半波正弦。对不同端约束，用有效长度 $\mu l$ 表达：
+\[
+ N_{cr}=\frac{\pi^2EI}{(\mu l)^2},\qquad
+ i=\sqrt{I/A},\qquad \lambda=\frac{\mu l}{i},\qquad
+ \sigma_{cr}=\frac{\pi^2E}{\lambda^2}.
+\]
+$E$ 为弹性模量，$I$ 为对应弯曲轴的截面惯性矩，$A$ 为面积，$\lambda$ 无量纲。两铰 $\mu=1$、固铰约0.7、两端固定0.5、固自由2；课件所示固端配可横向平移且保持方向的导向端取1。若两个平面的约束不同，按各自的 $\mu l$ 与 $I$ 求 $\lambda$；约束相同才可直接用 $I_{\min}$。\src{L15}{5--13}
+
+
+\begin{center}
+\includegraphics[width=.83\linewidth]{build/figure-support-lengths.png}\par
+图中红线为各支承的失稳挠曲线。先按该失稳方向的端部自由度选 $\mu$，再代有效长度。\src{L15}{9}
+\end{center}
+\textbf{薄木杆算例。}宽50 mm、弱向厚4 mm、$l=1$ m、$E=10$ GPa、两铰，$I_{\min}=50\times4^3/12=266.67\,\mathrm{mm^4}$，$N_{cr}=26.3$ N。在课件的理想欧拉模型中，两根几何和约束相同的薄壁杆若其有效轴压力、刚度与边界相同，临界应力相同；实际内压如何计入轴力须先读边界。相似放大同材料压杆时，$i$ 和 $l$ 同比例增加，柔度及理想临界应力不变，临界力则随面积变。\src{L15}{10--12,17--18}
+
+\subsection{按柔度区间选择临界应力模型}\label{buckling-regimes}
+令 $\lambda_p=\pi\sqrt{E/\sigma_p}$，$\sigma_p$ 是比例极限。当 $\lambda\ge\lambda_p$ 时，欧拉应力没有超过比例极限，适用于细长杆。若材料给出适用的直线经验式 $\sigma_{cr}=a-b\lambda$，课件以 $\lambda_s=(a-\sigma_s)/b$ 区分中长与短杆（$\sigma_s$ 是屈服应力）。中长杆在 $\lambda_s\le\lambda<\lambda_p$ 按适用经验式，短杆按材料强度校核。常数来自特定材料和试验，不能跨材料用，也不能把欧拉曲线向左外推。\src{L15}{13--18}
+\begin{center}
+\includegraphics[width=.69\linewidth]{build/figure-buckling-regimes.pdf}\par
+{临界应力随柔度变化的示意图。横轴 $\lambda$，纵轴 $\sigma_{cr}$；Ls、Lp 分别为 $\lambda_s,\lambda_p$。1 短杆强度区、2 中长杆经验区、3 欧拉区，曲线为定性示意。\src{L15}{16}}
+\end{center}
+
+\subsection{稳定安全条件、连杆算例与改进措施}\label{buckling-design}
+安全系数法用 $n_{st}=N_{cr}/N=\sigma_{cr}/\sigma\ge[n_{st}]$，$N$ 是受验杆的轴压力。折减系数法写 $\sigma\le\phi(\lambda)[\sigma]$，$\phi$ 由相应材料与规则取得，不能再把已经折减的许用应力重复除同一安全系数。样卷两铰圆杆 $\lambda=100>86.04$，应走欧拉区；先验单杆再把许用轴力换成节点外载，详见第\ref{sec:buckling}节。\src{L15}{19--20}\examref{p.5, 首题}
+
+\textbf{连杆算例。}课件在 $xoy$ 平面按两铰，$\lambda_z=94/1.732\approx54.3$；$xoz$ 平面按两固定，$\lambda_y=0.5\times88/0.722\approx60.9$，两平面的自由长度不同。控制平面为 $xoz$，$\lambda_s\approx57.1$、$\lambda_p\approx99.3$，故用该题材料的直线式。以 $\lambda_y\approx61$ 计得 $\sigma_{cr}\approx235.7\,\mathrm{MPa}$。$A=1500\,\mathrm{mm^2}$、轴压力110 kN 时，$N_{cr}\approx353.5\,\mathrm{kN}$、$n_{st}\approx3.21\ge3$。若希望两方向同等稳定，令 $(\mu_z l_z)^2/I_z=(\mu_y l_y)^2/I_y$。\src{L15}{21--25}
+
+\recap{通过有效侧向支撑缩短失稳长度、增加控制方向的惯性矩、改善端约束提高稳定性。加支撑后重新判断最不利方向；空心截面可在同面积下增大惯性矩，但也要留意模型未计入的局部屈曲。按“方向—柔度—区间—安全系数”的顺序回算。\src{L15}{26--29}}

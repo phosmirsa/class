@@ -1,0 +1,140 @@
+{
+  "course": "工程力学I",
+  "language": "zh",
+  "order": "L01–L15（文件名前缀，正文遵循原课件顺序）",
+  "assessment": "one sample exam; no multi-year frequency inference",
+  "themes": [
+    {
+      "theme": "刚体静力学",
+      "subtopics": [
+        {
+          "name": "模型、公理与受力图",
+          "lectures": [
+            "L01",
+            "L02"
+          ]
+        },
+        {
+          "name": "汇交力、力矩与力偶",
+          "lectures": [
+            "L03",
+            "L04"
+          ]
+        },
+        {
+          "name": "平面物体系与空间平衡",
+          "lectures": [
+            "L05",
+            "L06"
+          ]
+        },
+        {
+          "name": "重心、静摩擦与自锁",
+          "lectures": [
+            "L07"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "变形体与杆件",
+      "subtopics": [
+        {
+          "name": "内力、应力与应变",
+          "lectures": [
+            "L08"
+          ]
+        },
+        {
+          "name": "拉压强度、变形与材料试验",
+          "lectures": [
+            "L09"
+          ]
+        },
+        {
+          "name": "扭转、截面几何性质",
+          "lectures": [
+            "L10"
+          ]
+        },
+        {
+          "name": "弯曲强度、挠度与超静定",
+          "lectures": [
+            "L11"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "点应力与失效判据",
+      "subtopics": [
+        {
+          "name": "主应力、应力圆与广义胡克",
+          "lectures": [
+            "L12"
+          ]
+        },
+        {
+          "name": "能量与四种强度理论",
+          "lectures": [
+            "L12"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "组合变形与连接",
+      "subtopics": [
+        {
+          "name": "斜弯曲、偏心拉压、弯扭强度",
+          "lectures": [
+            "L13"
+          ]
+        },
+        {
+          "name": "单剪/双剪、挤压及连接件校核",
+          "lectures": [
+            "L14"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "压杆稳定",
+      "subtopics": [
+        {
+          "name": "有效长度、弱方向、欧拉与中短杆",
+          "lectures": [
+            "L15"
+          ]
+        }
+      ]
+    }
+  ],
+  "assessment_index": [
+    {
+      "name": "结构反力、杆系许可载荷、非对称梁",
+      "lectures": [
+        "L05",
+        "L09",
+        "L11"
+      ],
+      "exam": "EXAM pp.3–4"
+    },
+    {
+      "name": "双剪、欧拉稳定、弯扭轴径",
+      "lectures": [
+        "L13",
+        "L14",
+        "L15"
+      ],
+      "exam": "EXAM pp.2,5"
+    }
+  ],
+  "dependencies": [
+    "受力图 → 平衡方程 → 内力图 → 截面应力",
+    "正应力及切应力 → 主应力与强度理论 → 组合变形",
+    "连接件分力 → 分别验剪切、挤压",
+    "轴压力与支承 → 柔度分区 → 稳定安全系数"
+  ]
+}

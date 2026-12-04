@@ -1,0 +1,27 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{Liberation Serif}
+\setsansfont{Liberation Sans}
+\setmonofont{Liberation Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,graphicx,xcolor,hyperref,fancyhdr,enumitem}
+\definecolor{ink}{HTML}{173C58}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={工程力学期末复习}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small 工程力学 I · 样卷导向复习}\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[2]{{\small\color{ink}[#1, p.#2]}}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\topic}[3]{\subsection{#2}\label{#1}\src{#3}{}\par}
+\newcommand{\examref}[1]{{\small\color{ink}[样卷, #1]}}
+\newcommand{\warn}[1]{\par\textbf{核对提示：}#1\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\recap}[1]{\par\textbf{本讲自测：}#1}
+\begin{document}
+\section*{工程力学 I｜课程图谱}
+\input{course-map-content.tex}
+\end{document}

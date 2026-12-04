@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmonofont{DejaVu Sans Mono}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,booktabs,longtable,array,xcolor,hyperref,fancyhdr,enumitem}
+\DeclareFontShape{OML}{cmm}{m}{it}{<-> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<-> cmsy10}{}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<-> cmex10}{}
+\DeclareFontShape{OT1}{cmr}{m}{n}{<-> cmr10}{}
+\DeclareMathSizes{12}{10}{7}{5}
+\definecolor{ink}{HTML}{173C58}
+\definecolor{accent}{HTML}{B4483D}
+\definecolor{soft}{HTML}{EAF0F3}
+\definecolor{muted}{HTML}{56636D}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={工程力学 模拟试卷}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 工程力学}
+\fancyhead[R]{\small 模拟试卷}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[1]{{\small\color{ink}[#1]}}
+\newcommand{\observed}[1]{\textbf{Observed：}#1}
+\newcommand{\inferred}[1]{\textbf{Inferred：}#1}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\warn}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{易错点：}#1}}\par}
+\newcommand{\method}[1]{\par\colorbox{soft}{\parbox{.94\linewidth}{\textbf{解题路径：}#1}}\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\concept}[1]{\textbf{\color{ink}#1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newenvironment{formula}{\begin{center}\begin{minipage}{.94\linewidth}\color{ink}}{\end{minipage}\end{center}}
+
+\begin{document}
+\begin{center}{\LARGE\bfseries 工程力学·模拟试卷}\par\medskip 主卷 100 分 · 专项加练\end{center}
+写出公式适用条件、关键步骤和结果。专项加练独立作答。
+\subsection*{1. 约束反力与摩擦（14 分）}
+跨长 6 m 的水平简支梁，左铰右滚，距左 2 m 处受 18 kN 向下力，另有 12 kN m 顺时针力偶。求支座反力。另一水平面物块重 5 kN，静摩擦因数 0.4，受水平力 1.6 kN，求实际摩擦力。
+\vspace{9mm}
+\subsection*{2. 轴向与销钉（14 分）}
+一根直杆 $L=600$ mm、$A=300$ mm$^2$、$E=200$ GPa，受轴拉 24 kN。求应力和伸长。另有同载荷双剪销钉直径 12 mm，中板厚 8 mm、两侧板各厚 6 mm，求平均剪应力及最大平均挤压应力。
+\vspace{9mm}
+\subsection*{3. 扭转强度与刚度（14 分）}
+一端固支的实心圆轴，长 600 mm、直径 40 mm，端部施加 400 N m，$G=80$ GPa。求最大剪应力、自由端扭转角，并判断 $[\tau]=40$ MPa 及 $[\theta_{\rm end}]=1^\circ$ 是否都满足。
+\newpage
+\subsection*{4. 弯曲内力与变形（18 分）}
+简支梁长 4 m，全跨均布载荷 6 kN/m。取正弯矩为下缘受拉，画或给出剪力、弯矩表达式。若 $E=200$ GPa、$I=8.0\times10^{-6}$ m$^4$，求跨中挠度大小。
+\vspace{9mm}
+\subsection*{5. 主应力与强度（14 分）}
+某点 $\sigma_x=90$ MPa、$\sigma_y=-30$ MPa、$\tau_{xy}=45$ MPa，其余应力分量为零。求排序后的三主应力、绝对最大剪应力及 von Mises 等效应力。
+\vspace{9mm}
+\subsection*{6. 欧拉压杆（16 分）}
+压杆长 2.0 m，截面 $I_1=2.0\times10^{-7}$、$I_2=1.0\times10^{-7}$ m$^4$，$E=200$ GPa。绕两主轴的端部约束均为两端铰支，给定满足欧拉公式适用范围。求控制临界载荷和按稳定安全系数 2.5 的许可压力；若只在弱轴屈曲方向将有效长减半，重算控制临界载荷。
+\newpage
+\subsection*{7. 组合弯扭（10 分）}
+直径 50 mm 的实心圆轴圆周处有最大弯矩 600 N m 和扭矩 450 N m。求最大弯曲正应力、扭转剪应力，并给相应 von Mises 等效应力。
+\vspace{9mm}
+\subsection*{加练：偏心与有效长（不计入主卷）}
+矩形短柱 $A=1000$ mm$^2$、弯曲截面模量 $W=8000$ mm$^3$，轴压 20 kN、偏心距 12 mm。求两边缘应力（拉为正）。若同一细长杆有效长度从 $L$ 变成 $2L$，欧拉临界力如何变？
+\end{document}

@@ -1,0 +1,668 @@
+﻿source_id,lecture_id,page_or_slide,topic,concept_id,importance,disposition,summary_location,explanation_depth,visual_check,citation,notes
+L01,L01,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L01, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L01,L01,2,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.2]",
+L01,L01,3,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.3]",
+L01,L01,4,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.4]",
+L01,L01,5,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.5]",
+L01,L01,6,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.6]",
+L01,L01,7,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.7]",
+L01,L01,8,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.8]",
+L01,L01,9,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.9]",
+L01,L01,10,工程背景,context,B | Inferred:课程支撑,covered,final-review.tex / label:context,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.10]",
+L01,L01,11,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.11]",
+L01,L01,12,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.12]",
+L01,L01,13,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.13]",
+L01,L01,14,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.14]",
+L01,L01,15,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.15]",
+L01,L01,16,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.16]",
+L01,L01,17,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.17]",
+L01,L01,18,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.18]",
+L01,L01,19,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.19]",
+L01,L01,20,模型与安全指标,models,B | Inferred:课程支撑,covered,final-review.tex / label:models,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.20]",
+L01,L01,21,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L01, p.21]",仅学校/章节题名或致谢，无新增力学概念
+L01,L01,22,力与力系,force,B | Inferred:课程支撑,covered,final-review.tex / label:force,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.22]",
+L01,L01,23,力与力系,force,B | Inferred:课程支撑,covered,final-review.tex / label:force,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.23]",
+L01,L01,24,力与力系,force,B | Inferred:课程支撑,covered,final-review.tex / label:force,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.24]",
+L01,L01,25,力与力系,force,B | Inferred:课程支撑,covered,final-review.tex / label:force,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.25]",
+L01,L01,26,力与力系,force,B | Inferred:课程支撑,covered,final-review.tex / label:force,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.26]",
+L01,L01,27,力与力系,force,B | Inferred:课程支撑,covered,final-review.tex / label:force,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.27]",
+L01,L01,28,静力学公理,axioms,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axioms,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.28]",
+L01,L01,29,静力学公理,axioms,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axioms,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.29]",
+L01,L01,30,静力学公理,axioms,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axioms,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.30]",
+L01,L01,31,静力学公理,axioms,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axioms,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.31]",
+L01,L01,32,静力学公理,axioms,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axioms,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.32]",
+L01,L01,33,静力学公理,axioms,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axioms,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.33]",
+L01,L01,34,静力学公理,axioms,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axioms,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L01, p.34]",
+L01,L01,35,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L01, p.35]",仅学校/章节题名或致谢，无新增力学概念
+L02,L02,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L02, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L02,L02,2,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.2]",
+L02,L02,3,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.3]",
+L02,L02,4,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.4]",
+L02,L02,5,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.5]",
+L02,L02,6,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.6]",
+L02,L02,7,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.7]",
+L02,L02,8,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.8]",
+L02,L02,9,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.9]",
+L02,L02,10,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.10]",
+L02,L02,11,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.11]",
+L02,L02,12,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.12]",
+L02,L02,13,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.13]",
+L02,L02,14,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.14]",
+L02,L02,15,约束模型,constraints,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:constraints,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.15]",
+L02,L02,16,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.16]",
+L02,L02,17,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.17]",
+L02,L02,18,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.18]",
+L02,L02,19,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.19]",
+L02,L02,20,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.20]",
+L02,L02,21,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.21]",
+L02,L02,22,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.22]",
+L02,L02,23,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.23]",
+L02,L02,24,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.24]",
+L02,L02,25,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.25]",
+L02,L02,26,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.26]",
+L02,L02,27,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.27]",
+L02,L02,28,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.28]",
+L02,L02,29,受力图步骤与诊断,fbd,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.29]",
+L02,L02,30,受力图练习,fbd-recap,B | Inferred:课程支撑,covered,final-review.tex / label:fbd-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.30]",
+L02,L02,31,受力图练习,fbd-recap,B | Inferred:课程支撑,covered,final-review.tex / label:fbd-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L02, p.31]",
+L02,L02,32,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L02, p.32]",仅学校/章节题名或致谢，无新增力学概念
+L03,L03,1,梯子受力图重复,fbd,B | Inferred:课程支撑,duplicate,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.1]",与L02 pp.24-26重复，正文保留交叉引用
+L03,L03,2,梯子受力图重复,fbd,B | Inferred:课程支撑,duplicate,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.2]",与L02 pp.24-26重复，正文保留交叉引用
+L03,L03,3,梯子受力图重复,fbd,B | Inferred:课程支撑,duplicate,final-review.tex / label:fbd,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.3]",与L02 pp.24-26重复，正文保留交叉引用
+L03,L03,4,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L03, p.4]",仅学校/章节题名或致谢，无新增力学概念
+L03,L03,5,力的投影,projection,B | Inferred:课程支撑,covered,final-review.tex / label:projection,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.5]",
+L03,L03,6,力的投影,projection,B | Inferred:课程支撑,covered,final-review.tex / label:projection,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.6]",
+L03,L03,7,力的投影,projection,B | Inferred:课程支撑,covered,final-review.tex / label:projection,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.7]",
+L03,L03,8,力的投影,projection,B | Inferred:课程支撑,covered,final-review.tex / label:projection,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.8]",
+L03,L03,9,几何合成,polygon,B | Inferred:课程支撑,covered,final-review.tex / label:polygon,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.9]",
+L03,L03,10,几何合成,polygon,B | Inferred:课程支撑,covered,final-review.tex / label:polygon,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.10]",
+L03,L03,11,几何合成,polygon,B | Inferred:课程支撑,covered,final-review.tex / label:polygon,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.11]",
+L03,L03,12,几何合成,polygon,B | Inferred:课程支撑,covered,final-review.tex / label:polygon,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.12]",
+L03,L03,13,碾子与三力例型,roller,B | Inferred:课程支撑,covered,final-review.tex / label:roller,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.13]",
+L03,L03,14,碾子与三力例型,roller,B | Inferred:课程支撑,covered,final-review.tex / label:roller,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.14]",
+L03,L03,15,碾子与三力例型,roller,B | Inferred:课程支撑,covered,final-review.tex / label:roller,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.15]",
+L03,L03,16,碾子与三力例型,roller,B | Inferred:课程支撑,covered,final-review.tex / label:roller,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.16]",
+L03,L03,17,碾子与三力例型,roller,B | Inferred:课程支撑,covered,final-review.tex / label:roller,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.17]",
+L03,L03,18,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.18]",
+L03,L03,19,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.19]",
+L03,L03,20,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.20]",
+L03,L03,21,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.21]",
+L03,L03,22,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.22]",
+L03,L03,23,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.23]",
+L03,L03,24,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.24]",
+L03,L03,25,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.25]",
+L03,L03,26,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.26]",
+L03,L03,27,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.27]",
+L03,L03,28,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.28]",
+L03,L03,29,解析法及节点步骤,concurrent,B | Inferred:课程支撑,covered,final-review.tex / label:concurrent,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L03, p.29]",
+L03,L03,30,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L03, p.30]",仅学校/章节题名或致谢，无新增力学概念
+L04,L04,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L04, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L04,L04,2,力对点之矩,moment,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.2]",
+L04,L04,3,力对点之矩,moment,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.3]",
+L04,L04,4,力对点之矩,moment,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.4]",
+L04,L04,5,力对点之矩,moment,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.5]",
+L04,L04,6,力对点之矩,moment,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.6]",
+L04,L04,7,力对点之矩,moment,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.7]",
+L04,L04,8,力对点之矩,moment,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.8]",
+L04,L04,9,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.9]",
+L04,L04,10,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.10]",
+L04,L04,11,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.11]",
+L04,L04,12,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.12]",
+L04,L04,13,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.13]",
+L04,L04,14,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.14]",
+L04,L04,15,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.15]",
+L04,L04,16,力偶性质,couple,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.16]",
+L04,L04,17,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.17]",
+L04,L04,18,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.18]",
+L04,L04,19,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.19]",
+L04,L04,20,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.20]",
+L04,L04,21,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.21]",
+L04,L04,22,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.22]",
+L04,L04,23,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.23]",
+L04,L04,24,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.24]",
+L04,L04,25,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.25]",
+L04,L04,26,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.26]",
+L04,L04,27,力偶系合成与例型,couple-sum,B | Inferred:课程支撑,covered,final-review.tex / label:couple-sum,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L04, p.27]",
+L04,L04,28,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L04, p.28]",仅学校/章节题名或致谢，无新增力学概念
+L05,L05,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L05, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L05,L05,2,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.2]",
+L05,L05,3,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.3]",
+L05,L05,4,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.4]",
+L05,L05,5,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.5]",
+L05,L05,6,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.6]",
+L05,L05,7,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.7]",
+L05,L05,8,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.8]",
+L05,L05,9,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.9]",
+L05,L05,10,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.10]",
+L05,L05,11,力的平移与固定端,translation,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:translation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.11]",
+L05,L05,12,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.12]",
+L05,L05,13,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.13]",
+L05,L05,14,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.14]",
+L05,L05,15,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.15]",
+L05,L05,16,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.16]",
+L05,L05,17,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.17]",
+L05,L05,18,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.18]",
+L05,L05,19,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.19]",
+L05,L05,20,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.20]",
+L05,L05,21,主矢主矩与简化结果,resultant,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:resultant,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.21]",
+L05,L05,22,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.22]",
+L05,L05,23,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.23]",
+L05,L05,24,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.24]",
+L05,L05,25,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.25]",
+L05,L05,26,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.26]",
+L05,L05,27,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.27]",
+L05,L05,28,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.28]",
+L05,L05,29,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.29]",
+L05,L05,30,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.30]",
+L05,L05,31,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.31]",
+L05,L05,32,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.32]",
+L05,L05,33,独立平衡方程,equilibrium,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:equilibrium,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.33]",
+L05,L05,34,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.34]",
+L05,L05,35,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.35]",
+L05,L05,36,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.36]",
+L05,L05,37,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.37]",
+L05,L05,38,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.38]",
+L05,L05,39,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.39]",
+L05,L05,40,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.40]",
+L05,L05,41,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.41]",
+L05,L05,42,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.42]",
+L05,L05,43,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.43]",
+L05,L05,44,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.44]",
+L05,L05,45,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.45]",
+L05,L05,46,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.46]",
+L05,L05,47,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.47]",
+L05,L05,48,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.48]",
+L05,L05,49,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.49]",
+L05,L05,50,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.50]",
+L05,L05,51,物体系平衡,systems,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:systems,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.51]",
+L05,L05,52,摩擦制动与翻倒,friction-design,B | Inferred:课程支撑,covered,final-review.tex / label:friction-design,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.52]",
+L05,L05,53,摩擦制动与翻倒,friction-design,B | Inferred:课程支撑,covered,final-review.tex / label:friction-design,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.53]",
+L05,L05,54,摩擦制动与翻倒,friction-design,B | Inferred:课程支撑,covered,final-review.tex / label:friction-design,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.54]",
+L05,L05,55,摩擦制动与翻倒,friction-design,B | Inferred:课程支撑,covered,final-review.tex / label:friction-design,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.55]",
+L05,L05,56,摩擦制动与翻倒,friction-design,B | Inferred:课程支撑,covered,final-review.tex / label:friction-design,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.56]",
+L05,L05,57,摩擦制动与翻倒,friction-design,B | Inferred:课程支撑,covered,final-review.tex / label:friction-design,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.57]",
+L05,L05,58,摩擦制动与翻倒,friction-design,B | Inferred:课程支撑,covered,final-review.tex / label:friction-design,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.58]",
+L05,L05,59,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.59]",
+L05,L05,60,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.60]",
+L05,L05,61,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.61]",
+L05,L05,62,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.62]",
+L05,L05,63,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.63]",
+L05,L05,64,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.64]",
+L05,L05,65,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.65]",
+L05,L05,66,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.66]",
+L05,L05,67,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.67]",
+L05,L05,68,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.68]",
+L05,L05,69,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.69]",
+L05,L05,70,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.70]",
+L05,L05,71,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.71]",
+L05,L05,72,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.72]",
+L05,L05,73,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.73]",
+L05,L05,74,复杂结构练习顺序,systems-practice,B | Inferred:课程支撑,covered,final-review.tex / label:systems-practice,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L05, p.74]",
+L05,L05,75,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L05, p.75]",仅学校/章节题名或致谢，无新增力学概念
+L06,L06,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L06, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L06,L06,2,空间力矩,space-moment,B | Inferred:课程支撑,covered,final-review.tex / label:space-moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.2]",
+L06,L06,3,空间力矩,space-moment,B | Inferred:课程支撑,covered,final-review.tex / label:space-moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.3]",
+L06,L06,4,空间力矩,space-moment,B | Inferred:课程支撑,covered,final-review.tex / label:space-moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.4]",
+L06,L06,5,空间力矩,space-moment,B | Inferred:课程支撑,covered,final-review.tex / label:space-moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.5]",
+L06,L06,6,空间力矩,space-moment,B | Inferred:课程支撑,covered,final-review.tex / label:space-moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.6]",
+L06,L06,7,空间力矩,space-moment,B | Inferred:课程支撑,covered,final-review.tex / label:space-moment,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.7]",
+L06,L06,8,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.8]",
+L06,L06,9,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.9]",
+L06,L06,10,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.10]",
+L06,L06,11,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.11]",
+L06,L06,12,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.12]",
+L06,L06,13,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.13]",
+L06,L06,14,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.14]",
+L06,L06,15,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.15]",
+L06,L06,16,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.16]",
+L06,L06,17,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.17]",
+L06,L06,18,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.18]",
+L06,L06,19,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.19]",
+L06,L06,20,空间力偶,space-couple,B | Inferred:课程支撑,covered,final-review.tex / label:space-couple,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.20]",
+L06,L06,21,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.21]",
+L06,L06,22,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.22]",
+L06,L06,23,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.23]",
+L06,L06,24,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.24]",
+L06,L06,25,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.25]",
+L06,L06,26,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.26]",
+L06,L06,27,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.27]",
+L06,L06,28,空间简化与平衡,space-reduction,B | Inferred:课程支撑,covered,final-review.tex / label:space-reduction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.28]",
+L06,L06,29,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.29]",
+L06,L06,30,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.30]",
+L06,L06,31,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.31]",
+L06,L06,32,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.32]",
+L06,L06,33,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.33]",
+L06,L06,34,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.34]",
+L06,L06,35,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.35]",
+L06,L06,36,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.36]",
+L06,L06,37,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.37]",
+L06,L06,38,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.38]",
+L06,L06,39,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.39]",
+L06,L06,40,空间结构方法,space-examples,B | Inferred:课程支撑,covered,final-review.tex / label:space-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L06, p.40]",
+L06,L06,41,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L06, p.41]",仅学校/章节题名或致谢，无新增力学概念
+L07,L07,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L07, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L07,L07,2,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.2]",
+L07,L07,3,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.3]",
+L07,L07,4,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.4]",
+L07,L07,5,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.5]",
+L07,L07,6,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.6]",
+L07,L07,7,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.7]",
+L07,L07,8,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.8]",
+L07,L07,9,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.9]",
+L07,L07,10,重心形心,centroid,B | Inferred:课程支撑,covered,final-review.tex / label:centroid,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.10]",
+L07,L07,11,静摩擦与自锁,dry-friction,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:dry-friction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.11]",
+L07,L07,12,静摩擦与自锁,dry-friction,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:dry-friction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.12]",
+L07,L07,13,静摩擦与自锁,dry-friction,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:dry-friction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.13]",
+L07,L07,14,静摩擦与自锁,dry-friction,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:dry-friction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.14]",
+L07,L07,15,静摩擦与自锁,dry-friction,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:dry-friction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.15]",
+L07,L07,16,静摩擦与自锁,dry-friction,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:dry-friction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.16]",
+L07,L07,17,静摩擦与自锁,dry-friction,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:dry-friction,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.17]",
+L07,L07,18,滚动阻力,rolling,B | Inferred:课程支撑,covered,final-review.tex / label:rolling,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.18]",
+L07,L07,19,滚动阻力,rolling,B | Inferred:课程支撑,covered,final-review.tex / label:rolling,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.19]",
+L07,L07,20,滚动阻力,rolling,B | Inferred:课程支撑,covered,final-review.tex / label:rolling,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.20]",
+L07,L07,21,滚动阻力,rolling,B | Inferred:课程支撑,covered,final-review.tex / label:rolling,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.21]",
+L07,L07,22,摩擦平衡区间,friction-range,B | Inferred:课程支撑,covered,final-review.tex / label:friction-range,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.22]",
+L07,L07,23,摩擦平衡区间,friction-range,B | Inferred:课程支撑,covered,final-review.tex / label:friction-range,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.23]",
+L07,L07,24,摩擦平衡区间,friction-range,B | Inferred:课程支撑,covered,final-review.tex / label:friction-range,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.24]",
+L07,L07,25,摩擦平衡区间,friction-range,B | Inferred:课程支撑,covered,final-review.tex / label:friction-range,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.25]",
+L07,L07,26,摩擦平衡区间,friction-range,B | Inferred:课程支撑,covered,final-review.tex / label:friction-range,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.26]",
+L07,L07,27,摩擦平衡区间,friction-range,B | Inferred:课程支撑,covered,final-review.tex / label:friction-range,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.27]",
+L07,L07,28,摩擦平衡区间,friction-range,B | Inferred:课程支撑,covered,final-review.tex / label:friction-range,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L07, p.28]",
+L07,L07,29,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L07, p.29]",仅学校/章节题名或致谢，无新增力学概念
+L08,L08,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L08, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L08,L08,2,变形与材料假设,material-model,B | Inferred:课程支撑,covered,final-review.tex / label:material-model,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.2]",
+L08,L08,3,变形与材料假设,material-model,B | Inferred:课程支撑,covered,final-review.tex / label:material-model,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.3]",
+L08,L08,4,变形与材料假设,material-model,B | Inferred:课程支撑,covered,final-review.tex / label:material-model,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.4]",
+L08,L08,5,变形与材料假设,material-model,B | Inferred:课程支撑,covered,final-review.tex / label:material-model,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.5]",
+L08,L08,6,变形与材料假设,material-model,B | Inferred:课程支撑,covered,final-review.tex / label:material-model,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.6]",
+L08,L08,7,变形与材料假设,material-model,B | Inferred:课程支撑,covered,final-review.tex / label:material-model,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.7]",
+L08,L08,8,内力与应力,section-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:section-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.8]",
+L08,L08,9,内力与应力,section-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:section-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.9]",
+L08,L08,10,内力与应力,section-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:section-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.10]",
+L08,L08,11,内力与应力,section-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:section-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.11]",
+L08,L08,12,内力与应力,section-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:section-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.12]",
+L08,L08,13,内力与应力,section-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:section-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.13]",
+L08,L08,14,应变与本构,strain,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:strain,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.14]",
+L08,L08,15,应变与本构,strain,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:strain,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.15]",
+L08,L08,16,应变与本构,strain,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:strain,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.16]",
+L08,L08,17,应变与本构,strain,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:strain,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.17]",
+L08,L08,18,四种基本变形,deformation-types,B | Inferred:课程支撑,covered,final-review.tex / label:deformation-types,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.18]",
+L08,L08,19,四种基本变形,deformation-types,B | Inferred:课程支撑,covered,final-review.tex / label:deformation-types,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.19]",
+L08,L08,20,四种基本变形,deformation-types,B | Inferred:课程支撑,covered,final-review.tex / label:deformation-types,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.20]",
+L08,L08,21,四种基本变形,deformation-types,B | Inferred:课程支撑,covered,final-review.tex / label:deformation-types,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.21]",
+L08,L08,22,四种基本变形,deformation-types,B | Inferred:课程支撑,covered,final-review.tex / label:deformation-types,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.22]",
+L08,L08,23,四种基本变形,deformation-types,B | Inferred:课程支撑,covered,final-review.tex / label:deformation-types,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L08, p.23]",
+L08,L08,24,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L08, p.24]",仅学校/章节题名或致谢，无新增力学概念
+L09,L09,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L09, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L09,L09,2,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.2]",
+L09,L09,3,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.3]",
+L09,L09,4,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.4]",
+L09,L09,5,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.5]",
+L09,L09,6,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.6]",
+L09,L09,7,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.7]",
+L09,L09,8,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.8]",
+L09,L09,9,轴力图与正应力,axial-stress,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-stress,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.9]",
+L09,L09,10,斜截面与应力集中,inclined-axial,B | Inferred:课程支撑,covered,final-review.tex / label:inclined-axial,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.10]",
+L09,L09,11,斜截面与应力集中,inclined-axial,B | Inferred:课程支撑,covered,final-review.tex / label:inclined-axial,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.11]",
+L09,L09,12,斜截面与应力集中,inclined-axial,B | Inferred:课程支撑,covered,final-review.tex / label:inclined-axial,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.12]",
+L09,L09,13,斜截面与应力集中,inclined-axial,B | Inferred:课程支撑,covered,final-review.tex / label:inclined-axial,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.13]",
+L09,L09,14,强度三类问题,axial-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.14]",
+L09,L09,15,强度三类问题,axial-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.15]",
+L09,L09,16,强度三类问题,axial-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.16]",
+L09,L09,17,强度三类问题,axial-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.17]",
+L09,L09,18,强度三类问题,axial-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.18]",
+L09,L09,19,强度三类问题,axial-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.19]",
+L09,L09,20,强度三类问题,axial-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:axial-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.20]",
+L09,L09,21,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.21]",
+L09,L09,22,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.22]",
+L09,L09,23,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.23]",
+L09,L09,24,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.24]",
+L09,L09,25,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.25]",
+L09,L09,26,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.26]",
+L09,L09,27,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.27]",
+L09,L09,28,变形与能量,axial-deform,B | Inferred:课程支撑,covered,final-review.tex / label:axial-deform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.28]",
+L09,L09,29,超静定与变形协调,axial-indeterminate,B | Inferred:课程支撑,covered,final-review.tex / label:axial-indeterminate,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.29]",
+L09,L09,30,超静定与变形协调,axial-indeterminate,B | Inferred:课程支撑,covered,final-review.tex / label:axial-indeterminate,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.30]",
+L09,L09,31,超静定与变形协调,axial-indeterminate,B | Inferred:课程支撑,covered,final-review.tex / label:axial-indeterminate,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.31]",
+L09,L09,32,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.32]",
+L09,L09,33,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.33]",
+L09,L09,34,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.34]",
+L09,L09,35,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.35]",
+L09,L09,36,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.36]",
+L09,L09,37,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.37]",
+L09,L09,38,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.38]",
+L09,L09,39,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.39]",
+L09,L09,40,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.40]",
+L09,L09,41,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.41]",
+L09,L09,42,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.42]",
+L09,L09,43,材料试验与力学性能,tensile-test,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:tensile-test,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.43]",
+L09,L09,44,轴向章练习,axial-recap,B | Inferred:课程支撑,covered,final-review.tex / label:axial-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.44]",
+L09,L09,45,轴向章练习,axial-recap,B | Inferred:课程支撑,covered,final-review.tex / label:axial-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L09, p.45]",
+L09,L09,46,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L09, p.46]",仅学校/章节题名或致谢，无新增力学概念
+L10,L10,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L10, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L10,L10,2,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.2]",
+L10,L10,3,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.3]",
+L10,L10,4,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.4]",
+L10,L10,5,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.5]",
+L10,L10,6,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.6]",
+L10,L10,7,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.7]",
+L10,L10,8,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.8]",
+L10,L10,9,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.9]",
+L10,L10,10,扭矩图与薄壁圆管,torque-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torque-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.10]",
+L10,L10,11,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.11]",
+L10,L10,12,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.12]",
+L10,L10,13,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.13]",
+L10,L10,14,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.14]",
+L10,L10,15,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.15]",
+L10,L10,16,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.16]",
+L10,L10,17,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.17]",
+L10,L10,18,圆轴扭转推导与截面性质,circular-torsion,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:circular-torsion,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.18]",
+L10,L10,19,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.19]",
+L10,L10,20,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.20]",
+L10,L10,21,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.21]",
+L10,L10,22,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.22]",
+L10,L10,23,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.23]",
+L10,L10,24,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.24]",
+L10,L10,25,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.25]",
+L10,L10,26,静矩惯性矩与平行移轴,area-inertia,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:area-inertia,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.26]",
+L10,L10,27,扭转强度,torsion-strength,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.27]",
+L10,L10,28,扭转强度,torsion-strength,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.28]",
+L10,L10,29,扭转强度,torsion-strength,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.29]",
+L10,L10,30,扭转强度,torsion-strength,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.30]",
+L10,L10,31,扭转强度,torsion-strength,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.31]",
+L10,L10,32,扭转刚度能量与超静定,torsion-stiffness,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torsion-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.32]",
+L10,L10,33,扭转刚度能量与超静定,torsion-stiffness,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torsion-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.33]",
+L10,L10,34,扭转刚度能量与超静定,torsion-stiffness,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torsion-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.34]",
+L10,L10,35,扭转刚度能量与超静定,torsion-stiffness,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torsion-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.35]",
+L10,L10,36,扭转刚度能量与超静定,torsion-stiffness,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torsion-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.36]",
+L10,L10,37,扭转刚度能量与超静定,torsion-stiffness,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torsion-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.37]",
+L10,L10,38,扭转刚度能量与超静定,torsion-stiffness,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:torsion-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.38]",
+L10,L10,39,扭转练习,torsion-recap,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.39]",
+L10,L10,40,扭转练习,torsion-recap,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.40]",
+L10,L10,41,扭转练习,torsion-recap,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.41]",
+L10,L10,42,扭转练习,torsion-recap,B | Inferred:课程支撑,covered,final-review.tex / label:torsion-recap,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L10, p.42]",
+L10,L10,43,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L10, p.43]",仅学校/章节题名或致谢，无新增力学概念
+L11,L11,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L11, p.1]",仅学校/章节题名或致谢，无新增力学概念
+L11,L11,2,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.2]",
+L11,L11,3,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.3]",
+L11,L11,4,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.4]",
+L11,L11,5,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.5]",
+L11,L11,6,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.6]",
+L11,L11,7,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.7]",
+L11,L11,8,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.8]",
+L11,L11,9,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.9]",
+L11,L11,10,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.10]",
+L11,L11,11,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.11]",
+L11,L11,12,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.12]",
+L11,L11,13,梁模型与内力正号,beam-section,B | Inferred:课程支撑,covered,final-review.tex / label:beam-section,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.13]",
+L11,L11,14,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.14]",
+L11,L11,15,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.15]",
+L11,L11,16,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.16]",
+L11,L11,17,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.17]",
+L11,L11,18,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.18]",
+L11,L11,19,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.19]",
+L11,L11,20,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.20]",
+L11,L11,21,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.21]",
+L11,L11,22,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.22]",
+L11,L11,23,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.23]",
+L11,L11,24,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.24]",
+L11,L11,25,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.25]",
+L11,L11,26,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.26]",
+L11,L11,27,剪力弯矩图,qm-diagram,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:qm-diagram,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.27]",
+L11,L11,28,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.28]",
+L11,L11,29,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.29]",
+L11,L11,30,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.30]",
+L11,L11,31,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.31]",
+L11,L11,32,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.32]",
+L11,L11,33,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.33]",
+L11,L11,34,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.34]",
+L11,L11,35,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.35]",
+L11,L11,36,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.36]",
+L11,L11,37,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.37]",
+L11,L11,38,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.38]",
+L11,L11,39,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.39]",
+L11,L11,40,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.40]",
+L11,L11,41,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.41]",
+L11,L11,42,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.42]",
+L11,L11,43,弯曲正应力推导,bending-normal,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-normal,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.43]",
+L11,L11,44,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.44]",
+L11,L11,45,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.45]",
+L11,L11,46,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.46]",
+L11,L11,47,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.47]",
+L11,L11,48,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.48]",
+L11,L11,49,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.49]",
+L11,L11,50,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.50]",
+L11,L11,51,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.51]",
+L11,L11,52,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.52]",
+L11,L11,53,拉压校核与切应力,bending-shear,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:bending-shear,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.53]",
+L11,L11,54,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.54]",
+L11,L11,55,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.55]",
+L11,L11,56,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.56]",
+L11,L11,57,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.57]",
+L11,L11,58,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.58]",
+L11,L11,59,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.59]",
+L11,L11,60,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.60]",
+L11,L11,61,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.61]",
+L11,L11,62,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.62]",
+L11,L11,63,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.63]",
+L11,L11,64,弯曲强度设计,beam-strength,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:beam-strength,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.64]",
+L11,L11,65,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.65]",
+L11,L11,66,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.66]",
+L11,L11,67,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.67]",
+L11,L11,68,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.68]",
+L11,L11,69,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.69]",
+L11,L11,70,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.70]",
+L11,L11,71,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.71]",
+L11,L11,72,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.72]",
+L11,L11,73,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.73]",
+L11,L11,74,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.74]",
+L11,L11,75,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.75]",
+L11,L11,76,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.76]",
+L11,L11,77,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.77]",
+L11,L11,78,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.78]",
+L11,L11,79,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.79]",
+L11,L11,80,提高弯曲强度,beam-improve,B | Inferred:课程支撑,covered,final-review.tex / label:beam-improve,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.80]",
+L11,L11,81,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.81]",
+L11,L11,82,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.82]",
+L11,L11,83,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.83]",
+L11,L11,84,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.84]",
+L11,L11,85,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.85]",
+L11,L11,86,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.86]",
+L11,L11,87,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.87]",
+L11,L11,88,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.88]",
+L11,L11,89,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.89]",
+L11,L11,90,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.90]",
+L11,L11,91,挠度与边界条件,deflection-equation,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-equation,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.91]",
+L11,L11,92,积分法例题,deflection-examples,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.92]",
+L11,L11,93,积分法例题,deflection-examples,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.93]",
+L11,L11,94,积分法例题,deflection-examples,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.94]",
+L11,L11,95,积分法例题,deflection-examples,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.95]",
+L11,L11,96,积分法例题,deflection-examples,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.96]",
+L11,L11,97,积分法例题,deflection-examples,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.97]",
+L11,L11,98,积分法例题,deflection-examples,B | Inferred:课程支撑,covered,final-review.tex / label:deflection-examples,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.98]",
+L11,L11,99,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.99]",
+L11,L11,100,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-detail,"[L11, p.100]",原表工况2末列漏负号，附录已按分段式校正
+L11,L11,101,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-detail,"[L11, p.101]",
+L11,L11,102,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-detail,"[L11, p.102]",
+L11,L11,103,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-detail,"[L11, p.103]",
+L11,L11,104,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-detail,"[L11, p.104]",
+L11,L11,105,叠加法与外伸段,superposition,B | Inferred:课程支撑,duplicate,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.105]",内铰位移连续例重复p.91，正文仍在叠加法后说明
+L11,L11,106,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.106]",
+L11,L11,107,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.107]",
+L11,L11,108,叠加法与外伸段,superposition,B | Inferred:课程支撑,covered,final-review.tex / label:superposition,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.108]",
+L11,L11,109,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.109]",
+L11,L11,110,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.110]",
+L11,L11,111,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.111]",
+L11,L11,112,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.112]",
+L11,L11,113,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.113]",
+L11,L11,114,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.114]",
+L11,L11,115,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.115]",
+L11,L11,116,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.116]",
+L11,L11,117,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.117]",
+L11,L11,118,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.118]",
+L11,L11,119,刚度校核与超静定梁,beam-stiffness,B | Inferred:课程支撑,covered,final-review.tex / label:beam-stiffness,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L11, p.119]",
+L11,L11,120,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L11, p.120]",仅学校/章节题名或致谢，无新增力学概念
+L12,L12,1,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L12, p.1]",仅学校/章节题名或致谢，无新增力学概念；PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,2,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.2]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,3,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.3]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,4,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.4]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,5,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.5]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,6,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.6]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,7,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.7]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,8,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.8]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,9,应力状态与主应力,stress-state,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-state,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.9]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,10,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.10]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,11,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.11]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,12,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.12]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,13,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.13]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,14,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.14]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,15,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-detail,"[L12, p.15]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,16,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.16]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,17,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.17]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,18,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.18]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,19,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.19]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,20,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.20]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,21,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.21]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,22,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.22]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,23,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.23]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,24,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.24]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,25,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.25]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,26,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.26]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,27,应力变换与极值,stress-transform,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:stress-transform,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.27]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,28,应力圆,mohr,B | Inferred:课程支撑,covered,final-review.tex / label:mohr,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.28]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,29,应力圆,mohr,B | Inferred:课程支撑,covered,final-review.tex / label:mohr,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.29]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,30,应力圆,mohr,B | Inferred:课程支撑,covered,final-review.tex / label:mohr,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.30]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,31,应力圆,mohr,B | Inferred:课程支撑,covered,final-review.tex / label:mohr,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.31]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,32,应力圆,mohr,B | Inferred:课程支撑,covered,final-review.tex / label:mohr,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.32]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,33,应力圆,mohr,B | Inferred:课程支撑,covered,final-review.tex / label:mohr,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.33]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,34,应力圆,mohr,B | Inferred:课程支撑,covered,final-review.tex / label:mohr,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.34]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,35,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.35]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,36,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.36]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,37,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.37]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,38,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.38]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,39,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.39]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,40,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.40]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,41,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.41]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,42,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.42]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,43,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.43]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,44,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.44]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,45,广义胡克定律,general-hooke,B | Inferred:课程支撑,covered,final-review.tex / label:general-hooke,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.45]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,46,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.46]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,47,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.47]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,48,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.48]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,49,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.49]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,50,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.50]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,51,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.51]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,52,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.52]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,53,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.53]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,54,体积变形与能量,strain-energy,B | Inferred:课程支撑,covered,final-review.tex / label:strain-energy,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.54]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,55,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.55]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,56,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.56]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,57,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.57]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,58,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.58]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,59,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.59]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,60,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.60]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,61,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.61]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,62,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.62]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,63,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.63]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,64,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.64]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,65,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.65]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,66,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.66]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,67,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.67]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,68,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.68]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,69,四种强度理论,failure-theory,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-theory,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.69]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,70,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.70]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,71,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.71]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,72,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.72]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,73,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.73]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,74,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.74]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,75,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.75]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,76,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.76]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,77,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.77]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,78,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.78]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,79,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.79]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,80,强度理论应用,failure-applications,A | Explicit:样卷相关知识（非未来考试预测）,covered,final-review.tex / label:failure-applications,comprehensive:定义/解释与条件/应用/误区,checked-contact-sheet,"[L12, p.80]",PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L12,L12,81,封面/章节题页/致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet,"[L12, p.81]",仅学校/章节题名或致谢，无新增力学概念；PPTX原转换有字符碎片换行，采用原XML/不换行证据副本及代数核对，原文件未改
+L13,L13,1,封面,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.1]",封面或致谢，无新增概念。
+L13,L13,2,叠加原理与工程模型,combined-model,B | 课件基础及推导,covered,01 / label:combined-model,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.2]",目视检查原课件图、表及公式。
+L13,L13,3,叠加原理与工程模型,combined-model,B | 课件基础及推导,covered,01 / label:combined-model,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.3]",目视检查原课件图、表及公式。
+L13,L13,4,斜弯曲位移、应力及中性轴,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.4]",目视检查原课件图、表及公式。
+L13,L13,5,斜弯曲位移、应力及中性轴,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.5]",目视检查原课件图、表及公式。
+L13,L13,6,斜弯曲位移、应力及中性轴,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.6]",目视检查原课件图、表及公式。
+L13,L13,7,斜弯曲位移、应力及中性轴,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.7]",目视检查原课件图、表及公式。
+L13,L13,8,斜弯曲位移、应力及中性轴,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.8]",目视检查原课件图、表及公式。
+L13,L13,9,斜弯曲位移、应力及中性轴,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.9]",目视检查原课件图、表及公式。
+L13,L13,10,斜弯曲位移、应力及中性轴,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.10]",目视检查原课件图、表及公式。
+L13,L13,11,工字梁斜弯曲例题,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.11]",目视检查原课件图、表及公式。
+L13,L13,12,工字梁斜弯曲例题,oblique-bending,B | 课件基础及推导,covered,01 / label:oblique-bending,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.12]",目视检查原课件图、表及公式。
+L13,L13,13,偏心拉压及切槽方柱,eccentric-load,B | 课件基础及推导,covered,01 / label:eccentric-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.13]",目视检查原课件图、表及公式。
+L13,L13,14,偏心拉压及切槽方柱,eccentric-load,B | 课件基础及推导,covered,01 / label:eccentric-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.14]",目视检查原课件图、表及公式。
+L13,L13,15,偏心拉压及切槽方柱,eccentric-load,B | 课件基础及推导,covered,01 / label:eccentric-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.15]",目视检查原课件图、表及公式。
+L13,L13,16,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.16]",目视检查原课件图、表及公式。
+L13,L13,17,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.17]",目视检查原课件图、表及公式。
+L13,L13,18,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.18]",目视检查原课件图、表及公式。
+L13,L13,19,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.19]",目视检查原课件图、表及公式。
+L13,L13,20,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.20]",目视检查原课件图、表及公式。
+L13,L13,21,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.21]",目视检查原课件图、表及公式。
+L13,L13,22,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.22]",目视检查原课件图、表及公式。
+L13,L13,23,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.23]",目视检查原课件图、表及公式。
+L13,L13,24,弯扭应力、强度准则和两例,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.24]",目视检查原课件图、表及公式。
+L13,L13,25,小结与作业,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.25]",目视检查原课件图、表及公式。
+L13,L13,26,小结与作业,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.26]",目视检查原课件图、表及公式。
+L13,L13,27,小结与作业,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.27]",目视检查原课件图、表及公式。
+L13,L13,28,小结与作业,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.28]",目视检查原课件图、表及公式。
+L13,L13,29,小结与作业,bend-twist,A | 对应样卷的核心单元,covered,01 / label:bend-twist,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.29]",目视检查原课件图、表及公式。
+L13,L13,30,致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet; key diagrams checked at individual-page scale,"[L13, p.30]",封面或致谢，无新增概念。
+L14,L14,1,封面,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.1]",封面或致谢，无新增概念。
+L14,L14,2,连接件及单剪、双剪的强度,joint-shear,A | 对应样卷的核心单元,covered,01 / label:joint-shear,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.2]",目视检查原课件图、表及公式。
+L14,L14,3,连接件及单剪、双剪的强度,joint-shear,A | 对应样卷的核心单元,covered,01 / label:joint-shear,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.3]",目视检查原课件图、表及公式。
+L14,L14,4,连接件及单剪、双剪的强度,joint-shear,A | 对应样卷的核心单元,covered,01 / label:joint-shear,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.4]",目视检查原课件图、表及公式。
+L14,L14,5,连接件及单剪、双剪的强度,joint-shear,A | 对应样卷的核心单元,covered,01 / label:joint-shear,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.5]",目视检查原课件图、表及公式。
+L14,L14,6,连接件及单剪、双剪的强度,joint-shear,A | 对应样卷的核心单元,covered,01 / label:joint-shear,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.6]",目视检查原课件图、表及公式。
+L14,L14,7,连接件及单剪、双剪的强度,joint-shear,A | 对应样卷的核心单元,covered,01 / label:joint-shear,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.7]",目视检查原课件图、表及公式。
+L14,L14,8,投影挤压面积、销钉设计,bearing,A | 对应样卷的核心单元,covered,01 / label:bearing,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.8]",目视检查原课件图、表及公式。
+L14,L14,9,投影挤压面积、销钉设计,bearing,A | 对应样卷的核心单元,covered,01 / label:bearing,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.9]",目视检查原课件图、表及公式。
+L14,L14,10,平键剪切挤压、冲裁,bearing,A | 对应样卷的核心单元,covered,01 / label:bearing,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.10]",目视检查原课件图、表及公式。
+L14,L14,11,平键剪切挤压、冲裁,bearing,A | 对应样卷的核心单元,covered,01 / label:bearing,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.11]",目视检查原课件图、表及公式。
+L14,L14,12,平键剪切挤压、冲裁,bearing,A | 对应样卷的核心单元,covered,01 / label:bearing,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.12]",目视检查原课件图、表及公式。
+L14,L14,13,铆钉组与小结,bearing,A | 对应样卷的核心单元,covered,01 / label:bearing,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.13]",目视检查原课件图、表及公式。
+L14,L14,14,铆钉组与小结,bearing,A | 对应样卷的核心单元,covered,01 / label:bearing,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.14]",目视检查原课件图、表及公式。
+L14,L14,15,致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet; key diagrams checked at individual-page scale,"[L14, p.15]",封面或致谢，无新增概念。
+L15,L15,1,封面,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.1]",封面或致谢，无新增概念。
+L15,L15,2,稳定性与薄杆案例,buckling-concept,A | 对应样卷的核心单元,covered,01 / label:buckling-concept,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.2]",目视检查原课件图、表及公式。
+L15,L15,3,稳定性与薄杆案例,buckling-concept,A | 对应样卷的核心单元,covered,01 / label:buckling-concept,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.3]",目视检查原课件图、表及公式。
+L15,L15,4,稳定性与薄杆案例,buckling-concept,A | 对应样卷的核心单元,covered,01 / label:buckling-concept,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.4]",目视检查原课件图、表及公式。
+L15,L15,5,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.5]",目视检查原课件图、表及公式。
+L15,L15,6,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.6]",目视检查原课件图、表及公式。
+L15,L15,7,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.7]",目视检查原课件图、表及公式。
+L15,L15,8,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.8]",目视检查原课件图、表及公式。
+L15,L15,9,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.9]",目视检查原课件图、表及公式。
+L15,L15,10,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.10]",目视检查原课件图、表及公式。
+L15,L15,11,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.11]",目视检查原课件图、表及公式。
+L15,L15,12,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.12]",目视检查原课件图、表及公式。
+L15,L15,13,临界力推导、支承系数与柔度,euler-load,A | 对应样卷的核心单元,covered,01 / label:euler-load,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.13]",目视检查原课件图、表及公式。
+L15,L15,14,经验式、三种细长程度及思考,buckling-regimes,A | 对应样卷的核心单元,covered,01 / label:buckling-regimes,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.14]",目视检查原课件图、表及公式。
+L15,L15,15,经验式、三种细长程度及思考,buckling-regimes,A | 对应样卷的核心单元,covered,01 / label:buckling-regimes,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.15]",目视检查原课件图、表及公式。
+L15,L15,16,经验式、三种细长程度及思考,buckling-regimes,A | 对应样卷的核心单元,covered,01 / label:buckling-regimes,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.16]",目视检查原课件图、表及公式。
+L15,L15,17,经验式、三种细长程度及思考,buckling-regimes,A | 对应样卷的核心单元,covered,01 / label:buckling-regimes,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.17]",目视检查原课件图、表及公式。
+L15,L15,18,经验式、三种细长程度及思考,buckling-regimes,A | 对应样卷的核心单元,covered,01 / label:buckling-regimes,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.18]",目视检查原课件图、表及公式。
+L15,L15,19,稳定安全条件、折减和连杆例,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.19]",目视检查原课件图、表及公式。
+L15,L15,20,稳定安全条件、折减和连杆例,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.20]",目视检查原课件图、表及公式。
+L15,L15,21,稳定安全条件、折减和连杆例,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.21]",目视检查原课件图、表及公式。
+L15,L15,22,稳定安全条件、折减和连杆例,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.22]",目视检查原课件图、表及公式。
+L15,L15,23,稳定安全条件、折减和连杆例,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.23]",目视检查原课件图、表及公式。
+L15,L15,24,稳定安全条件、折减和连杆例,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.24]",目视检查原课件图、表及公式。
+L15,L15,25,稳定安全条件、折减和连杆例,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.25]",目视检查原课件图、表及公式。
+L15,L15,26,改进措施及小结,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.26]",目视检查原课件图、表及公式。
+L15,L15,27,改进措施及小结,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.27]",目视检查原课件图、表及公式。
+L15,L15,28,改进措施及小结,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.28]",目视检查原课件图、表及公式。
+L15,L15,29,改进措施及小结,buckling-design,A | 对应样卷的核心单元,covered,01 / label:buckling-design,comprehensive:定义、公式、条件、例题或回顾,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.29]",目视检查原课件图、表及公式。
+L15,L15,30,致谢,admin,C | Administrative,administrative,coverage-report.md,not-applicable,checked-contact-sheet; key diagrams checked at individual-page scale,"[L15, p.30]",封面或致谢，无新增概念。
+KEY,assessment,1,样卷题解与答案核对,sec:choices; sec:blanks; sec:structure,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:choices; sec:blanks; sec:structure,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[KEY, p.1]",
+KEY,assessment,2,样卷题解与答案核对,sec:axial; sec:bending; sec:buckling,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:axial; sec:bending; sec:buckling,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[KEY, p.2]",
+KEY,assessment,3,样卷题解与答案核对,sec:buckling; sec:combined,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:buckling; sec:combined,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[KEY, p.3]",
+EXAM,assessment,1,样卷题解与答案核对,sec:choices,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:choices,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[EXAM, p.1]",
+EXAM,assessment,2,样卷题解与答案核对,sec:blanks,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:blanks,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[EXAM, p.2]",板厚文字与图冲突，已给两种解释，不将原题视为唯一挤压答案
+EXAM,assessment,3,样卷题解与答案核对,sec:structure,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:structure,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[EXAM, p.3]",
+EXAM,assessment,4,样卷题解与答案核对,sec:axial; sec:bending,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:axial; sec:bending,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[EXAM, p.4]",加载点按图B，原文字A冲突；梁拉压标签已校正
+EXAM,assessment,5,样卷题解与答案核对,sec:buckling; sec:combined,A | Explicit:样卷直接考查,covered,final-review.tex / label:sec:buckling; sec:combined,worked-solution:步骤/数值/条件/原卷冲突,checked-detail,"[EXAM, p.5]",

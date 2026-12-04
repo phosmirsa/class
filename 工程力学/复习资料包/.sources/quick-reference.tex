@@ -1,0 +1,91 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm,headheight=15pt]{geometry}
+\usepackage{fontspec,xeCJK}
+\setmainfont{Liberation Serif}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,graphicx,xcolor,hyperref,fancyhdr,enumitem}
+\definecolor{ink}{HTML}{173C58}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={工程力学期末复习}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small 工程力学 I · 样卷导向复习}\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlist{nosep,leftmargin=1.6em}
+\renewcommand{\contentsname}{目录}
+\newcommand{\src}[2]{{\small\color{ink}[#1, p.#2]}}
+\newcommand{\key}[1]{\par\textbf{#1}\quad}
+\newcommand{\topic}[3]{\subsection{#2}\label{#1}\src{#3}{}\par}
+\newcommand{\examref}[1]{{\small\color{ink}[样卷, #1]}}
+\newcommand{\warn}[1]{\par\textbf{核对提示：}#1\par}
+\newcommand{\unit}[1]{\,\mathrm{#1}}
+\newcommand{\recap}[1]{\par\textbf{本讲自测：}#1}
+\begin{document}
+\begin{center}{\LARGE 工程力学期末公式速查}\par\small 样卷优先 · 每条先核对模型与单位\end{center}
+\textbf{怎么用：}先按题型找一节，再核对符号、适用条件。式中未另注时力N、长度mm、应力MPa，力矩用N\,mm；1 kN\,m=$10^6$ N\,mm，1 cm$^4=10^4$ mm$^4$。只有一份样卷，下面的优先顺序不是历年高频统计。
+\section{先识别题型}
+\begin{tabular}{p{.18\linewidth}p{.37\linewidth}p{.35\linewidth}}\toprule
+样卷计算题 & 首先做什么 & 最后检查什么\\\midrule
+结构反力 & 拆内铰，先解容易的一半 & 全局力、矩残差为零\\
+拉压杆系 & 节点平衡求每根杆轴力 & 各杆许可载荷取最小\\
+非对称梁 & 反力、Q/M图、两侧边距 & 正负M处上下缘分别验拉压\\
+压杆稳定 & 先验细长比与欧拉适用性 & 临界轴力除安全系数后回到外载\\
+弯扭轴径 & 皮带合力与转矩分开算 & 危险截面与第四强度理论\\\bottomrule
+\end{tabular}\par\examref{pp.3--5}
+\section{静力学：受力图、平衡、摩擦}
+\key{约束反力}光滑接触沿法线且只能压；柔索沿索且只能拉；平面铰有两个力分量；滚支座只有一个法向反力；固定端另有反力偶。二力构件只受两力，平衡时两力沿两作用点连线，新增自重或第三个外载后须重判。应用：拆内铰时两侧力反向，整体图不画内力。\src{L01}{29--33}\src{L02}{2--26}
+\key{平面平衡}$\sum F_x=0,\sum F_y=0,\sum M_O=0$；取逆时针矩为正时$M_O=xF_y-yF_x=\pm Fh$，h为作用线垂距。平行力系只有两个独立方程。力多边形闭合仅说明$\sum\mathbf F=0$，还要检查总矩。应用：样卷三角形三力留下力偶。\src{L04}{3--8,20}\src{L05}{22--27}
+\key{载荷等效}均布q作用长l，合力ql在中点；从0到q的三角形合力ql/2，距零端2l/3。等效用于整体反力；切进载荷区算内力时，只保留截段载荷。\src{L04}{8}\src{L11}{14--27}
+\key{力偶与移力}力偶矩$M=\pm Fd$，主矢零；力从A平移到O须补$M_O(\mathbf F)$。力偶移转限同一刚体，不能跨内铰保持各构件反力。应用：样卷选择4。\src{L04}{9--16}\src{L05}{2--17,37}
+\key{空间力系}$\mathbf M=\mathbf r\times\mathbf F$，分量$M_x=yF_z-zF_y$等循环；一般平衡三力、三矩共六方程。轴矩为点矩在轴上的投影，力平行轴或作用线穿轴时为零。\src{L06}{3--7,27--28}
+\key{重心与形心}$x_C=\sum G_ix_i/\sum G_i$；均匀等厚板改用面积权重，孔洞负面积。应用：组合T形截面先求形心再求I。\src{L07}{3--10}\src{L10}{23--26}
+\key{摩擦}$|F_s|\le f_sN$，临界才等号；滑动时$F_d=f_dN$反向于相对速度；摩擦角$\tan\varphi_f=f_s$。水平地面受斜向下F时N不是原重力。滚阻$|M_f|\le\delta N$，$\delta$单位为长度。应用：样卷先求需求0.866F，上限0.87F，故仍静止。\src{L07}{11--21}\examref{填空3}
+\section{应力、拉压、剪切、扭转}
+\key{拉压强度}$\sigma=N/A$，A净面积，拉正压负；远离加载局部、轴向均匀受力适用。$|N|/A\le[\sigma]$；不同拉压许用值按符号选。杆系$N_i=k_iF$时$F_{allow}=\min_i([\sigma_i]A_i/|k_i|)$。\src{L09}{2--20}
+\key{拉压变形}$\Delta l=\sum N_il_i/(E_iA_i)$或积分；$\varepsilon=\sigma/E$，横向$\varepsilon_t=-\nu\varepsilon$，$G=E/[2(1+\nu)]$。小变形线弹性条件；压缩段贡献负值。轴向应变能$U=N^2l/(2EA)$适于准静态弹性加载。\src{L09}{21--31}
+\key{销钉剪切}$\tau_{avg}=F/(n_sA_s)$，n为剪切面数，圆销$A_s=\pi d^2/4$；双剪$n_s=2$给$2F/(\pi d^2)$。挤压按每块板实际分力除投影面积td。中板厚2t且承F时$F/(2td)$，厚t时$F/(td)$，不能混用。\examref{填空4}\src{KEY}{1}\src{L14}{5--9}
+\key{扭矩与功率}$T$由截面一侧外扭矩代数和求得；传动外力偶$m=9549P/n$，P用kW、n用r/min，m为N\,m。皮带轮$T=(F_{tight}-F_{slack})R$；横向弯曲载荷为两皮带力的矢量和。\src{L10}{4--7}\examref{最后一题}
+\key{圆轴扭转}$\tau=T\rho/I_p$，$\tau_{max}=|T|/W_t$；$\varphi'=T/(GI_p)$，$\varphi=\sum T_il_i/(G_iI_{pi})$。实心圆$I_p=\pi d^4/32,W_t=\pi d^3/16$，圆环以外径D代d并乘$1-(d/D)^4$。限圆截面线弹性模型；转角结果rad，度/m需换算。\src{L10}{11--18,27--38}
+\section{截面几何量与梁}
+\key{量纲先辨}$S_z=\int y\,dA$单位mm$^3$；$I_z=\int y^2dA$单位mm$^4$；$I_p=I_y+I_z$；$W=I/y_{edge}$单位mm$^3$；$i=\sqrt{I/A}$单位mm。平行移轴$I=I_c+Aa^2$，必须从形心平行轴出发。\src{L10}{19--26}
+\begin{center}\begin{tabular}{llll}\toprule
+截面 & 面积A & 弯曲I、W & 扭转$I_p,W_t$\\\midrule
+矩形b$\times$h & bh & $bh^3/12,\ bh^2/6$ & 不套圆轴式\\
+实心圆d & $\pi d^2/4$ & $\pi d^4/64,\pi d^3/32$ & $\pi d^4/32,\pi d^3/16$\\
+圆环D、d & $\pi(D^2-d^2)/4$ & $\pi(D^4-d^4)/64,\ 2I/D$ & $2I,\ 2I_p/D$\\\bottomrule
+\end{tabular}\end{center}\src{L10}{17,22}\src{L11}{36}
+\key{Q/M图}本课q向上为正时$Q'=q,M'=Q$；若q代表向下载荷大小则$Q'=-q$。集中力使Q跳，力偶使M跳；无分布载荷时Q常数、M直线。$Q=0$是M极值候选，还要比端点、跳点。\src{L11}{14--27}
+\key{弯曲正应力}$|\sigma|=|My|/I=|M|/W_{edge}$。小变形、线弹性、平面弯曲；正M下缘受拉，负M上缘受拉。非对称截面需两侧W，正负M截面分别检查。应用：样卷最大$|M|$处不是最大拉应力处。\src{L11}{28--45}\examref{梁计算题}
+\key{弯曲剪应力}$\tau=QS^*/(Ib)$，$S^*$是部分面积的静矩，b是所求高度处宽度。矩形$\tau_{max}=3|Q|/(2A)$，实心圆$4|Q|/(3A)$。矩形中性轴最大切应力、外缘最大正应力，位置不同。\src{L11}{46--53}
+\key{挠曲线}$\theta=v',EIv''=M$（本文v向上）；固定端$v=\theta=0$，简支端$v=0$。普通连续点v、$\theta$连续；内铰只有位移连续，转角可不同。叠加只在线弹性小变形下使用。\src{L11}{81--108}
+\begin{center}\begin{tabular}{p{.41\linewidth}p{.25\linewidth}p{.24\linewidth}}\toprule
+等截面梁与载荷（大小） & 最大挠度 & 特定转角大小\\\midrule
+悬臂端集中力P & $Pl^3/(3EI)$ & 自由端$Pl^2/(2EI)$\\
+悬臂全跨均布q & $ql^4/(8EI)$ & 自由端$ql^3/(6EI)$\\
+悬臂端力偶m & $ml^2/(2EI)$ & 自由端$ml/(EI)$\\
+简支跨中集中力P & $Pl^3/(48EI)$ & 支座$Pl^2/(16EI)$\\
+简支全跨均布q & $5ql^4/(384EI)$ & 支座$ql^3/(24EI)$\\\bottomrule
+\end{tabular}\end{center}
+各结果均为大小，方向按图；l为跨度，EI恒定，不适于支承不同或有内铰而未处理的梁。偏心载荷和其他工况用课件表或分段积分，最大挠度未必在载点。\src{L11}{92--104}
+\section{应力状态与强度理论}
+\key{面内主应力}$\sigma_\pm=(\sigma_x+\sigma_y)/2\pm R$，$R=\sqrt{[(\sigma_x-\sigma_y)/2]^2+\tau_{xy}^2}$。求主平面角需遵守原图切应力正号，不能只凭反正切判最大主平面。\src{L12}{10--22}
+\key{空间最大切应力}先补第三主应力并排序$\sigma_1\ge\sigma_2\ge\sigma_3$，再取$(\sigma_1-\sigma_3)/2$。面内R未必等于此值；样卷130、30、$-30$ MPa给80 MPa。\src{L12}{14--18}\examref{填空5}
+\key{广义胡克定律}$\varepsilon_x=[\sigma_x-\nu(\sigma_y+\sigma_z)]/E$，其余循环。平面应力$\sigma_z=0$时，$\sigma_x=E(\varepsilon_x+\nu\varepsilon_y)/(1-\nu^2)$。平面应力不表示厚度应变零。\src{L12}{35--45}
+\key{体积与形状}$\Theta=(1-2\nu)(\sigma_1+\sigma_2+\sigma_3)/E$；等三向静水应力只改体积，纯剪切一阶不改体积。形状改变能由三组主应力差平方决定。应用：解释von Mises对静水分量不敏感。\src{L12}{46--54}
+\begin{center}\begin{tabular}{p{.21\linewidth}p{.48\linewidth}p{.21\linewidth}}\toprule
+准则 & 校核式 & 主要着眼点\\\midrule
+第一 & $\sigma_1\le[\sigma]$ & 脆性拉断\\
+第二 & $\sigma_1-\nu(\sigma_2+\sigma_3)\le[\sigma]$ & 最大伸长应变\\
+第三/Tresca & $\sigma_1-\sigma_3\le[\sigma]$ & 塑性屈服\\
+第四/von Mises & $\sqrt{\tfrac12\sum_{cyc}(\sigma_i-\sigma_j)^2}\le[\sigma]$ & 塑性屈服\\\bottomrule
+\end{tabular}\end{center}
+应按题设和材料破坏类型选用；第一、第二不作为任意全压状态的万能判据。主应力排序后再用第三；第四同时考虑中间主应力。\src{L12}{55--69}
+\key{平面正应力叠加剪应力}当另一面正应力零时，第三理论$\sqrt{\sigma^2+4\tau^2}$，第四理论$\sqrt{\sigma^2+3\tau^2}$。弯扭圆轴$\sigma=M/W,\tau=T/(2W)$，故第四等效应力$\sqrt{M^2+3T^2/4}/W$。\src{L12}{62--66}\examref{最后一题}
+\section{组合变形、连接与稳定}
+\key{斜弯曲与偏心拉压}在同一截面按点叠加 $\sigma=N/A+M_yz/I_y+M_zy/I_z$（按课件拉为正的弯矩符号）。悬臂端载 $|v_y|=|F_y|l^3/(3EI_z)$，$|v_z|=|F_z|l^3/(3EI_y)$；查两方向挠度和同点应力。圆轴弯扭先合成两正交弯矩，再与该截面扭矩配对。\src{L13}{4--17,22--27}
+\key{平键与冲裁}平键 $Q=2m/d$，$A_s=bl$、$A_{bs}=hl/2$（按课件有效接触高度），分别用 $Q/A_s$、$Q/A_{bs}$。冲圆孔 $F=\pi dt\tau_b$，面积是孔周长乘板厚。\src{L14}{10--14}
+\key{压杆方向及柔度}各平面用对应 $i=\sqrt{I/A}$ 和 $\lambda=\mu l/i$；圆杆 $i=d/4$。两铰、固铰、两固、固自由的 $\mu$ 为 1、约0.7、0.5、2。两向边界不同时，逐向比较。\src{L15}{8--13,21--25}
+\key{按区间选式}当 $\lambda\ge\lambda_p=\pi\sqrt{E/\sigma_p}$，用 $N_{cr}=\pi^2 EI/(\mu l)^2$；$\lambda_s\le\lambda<\lambda_p$ 按材料有效经验式 $\sigma_{cr}=a-b\lambda$（课件 $\lambda_s=(a-\sigma_s)/b$）；更短走强度校核。\src{L15}{12--18}
+\key{安全系数与外载换算}$N\le N_{cr}/[n_{st}]$；折减系数法 $\sigma\le\phi[\sigma]$，$\phi$ 按采用的材料规则确定。样卷 $d=32,l=800$ mm，$E=210000,\sigma_p=280$ MPa，$\lambda=100>86.04$，$N_{cr}\approx166.69$ kN，$N=P/\sqrt3$，故 $P_{allow}\approx96.24$ kN。\src{L15}{19--20}\examref{p.5, 首题}
+\section{交卷前一分钟}
+检查：研究对象是否清楚；各力是否属于该物体；力矩单位是否统一；拉压和剪切方向是否明示；直径是否向上取值；非对称梁是否查两侧；主应力是否补零并排序；结果是否代回平衡；稳定条件是否先验。更详细的原卷冲突与误区见配套《易错点与辨析》。
+
+\end{document}
